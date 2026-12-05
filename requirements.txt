@@ -1,0 +1,9 @@
+# Math Understanding project (exam ID 18) - Python dependencies
+# Install:  python -m venv .venv
+#           .venv\Scripts\python -m pip install -r requirements.txt   (Windows)
+#           .venv/bin/python -m pip install -r requirements.txt       (Linux)
+#           python -m spacy download en_core_web_sm
+beautifulsoup4>=4.12   # HTML parsing of the arXiv (LaTeXML) pages
+lxml>=5.0              # fast HTML parser backend for BeautifulSoup
+spacy>=3.7,<4.0        # sentence splitting, POS tags, noun phrases (no LLM)
+numpy>=1.26            # TF-IDF vectors and cosine matrix of the relation metric

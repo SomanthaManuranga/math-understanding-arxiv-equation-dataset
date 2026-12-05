@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets and local keys: never commit
+*_Key.txt
+*.key
+.env
+
+# Course material (not mine to publish)
+NLP Descrip.pdf
+pra_nlp_w26*.pdf
+
+# Cached arXiv pages: re-created by `python -m mathds.download`
+data/raw/
+data/check/html/
+
+# Report draft and LaTeX build files (final PDF is added after submission)
+report/
+report_*.bbl
+report_*.blg
+
+# Editor / assistant state
+.claude/
+.vscode/
+.idea/

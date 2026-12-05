@@ -1,0 +1,1436 @@
+<!DOCTYPE html><html><head><meta charset='utf-8'><title>LLM test 18</title><style>
+body { font-family: Arial, sans-serif; max-width: 980px; margin: 20px auto;
+       padding: 0 12px; color: #222; }
+.card { border: 1px solid #bbb; border-radius: 6px; padding: 12px;
+        margin: 16px 0; }
+.card h2 { margin: 0 0 6px 0; font-size: 18px; }
+textarea { width: 100%; box-sizing: border-box; font-family: Consolas,
+           monospace; font-size: 12px; }
+.message { height: 150px; background: #f4f4f4; }
+.answer { height: 190px; }
+button { padding: 6px 14px; margin: 6px 6px 6px 0; cursor: pointer; }
+.done { border-color: #2a8a2a; background: #f3fbf3; }
+.note { background: #fff7d6; border: 1px solid #e0c95a; padding: 10px;
+        border-radius: 6px; }
+label { margin-right: 14px; }
+input[type=text] { width: 320px; }
+#bar { position: sticky; top: 0; background: #fff; padding: 8px 0;
+       border-bottom: 1px solid #ccc; }
+</style></head><body>
+<h1>LLM test of the dataset (exam id 18)</h1>
+<div class="note">
+<b>Rules of the task:</b> use OTHAWKI (othawki.oth-aw.de), chat in the browser; switch
+<b>Websearch off</b> and <b>DeepResearch off</b>; do everything by hand
+(copy, paste, no script or browser automation); one <b>new chat</b> for
+every prompt, so that an earlier context cannot help; do not correct or
+shorten the answers.
+</div>
+<p>Model name as shown on the platform:
+<label><input type="text" value="" data-owner="test" data-field="model"> </label><br>
+Date of the test: <label><input type="text" value="" data-owner="test" data-field="date"> </label><br>
+<label><input type="checkbox" value="" data-owner="test" data-field="websearch_off"> Websearch was off</label>
+<label><input type="checkbox" value="" data-owner="test" data-field="deepresearch_off"> DeepResearch was off</label></p>
+<div id="bar"><button onclick="download()">Download answers
+(test_answers_18.json)</button> <span id="progress"></span></div>
+<div class="card" id="P1">
+<h2>P1: question without context (comparison for P2)</h2>
+<p><b>Question:</b> In the arXiv paper 1407.6340, how is the steady-state translation rate $R$ defined, and how is it related to the occupancy levels $e_{i}$ of the sites?<br>
+<b>Context from the dataset:</b> no context</p>
+<p>1. Open a <b>new chat</b>, copy this message and paste it:</p>
+<textarea class="message" id="message-P1" readonly>In the arXiv paper 1407.6340, how is the steady-state translation rate $R$ defined, and how is it related to the occupancy levels $e_{i}$ of the sites?</textarea>
+<button onclick="copyMessage('P1')">Copy message</button>
+<span id="copied-P1"></span>
+<p>2. Paste the complete answer of the model here:</p>
+<textarea class="answer" data-owner="P1" data-field="answer"></textarea>
+<details><summary>3. Judge the answer (open for the expected content)
+</summary><ul><li>The model cannot know the paper from its id.</li><li>A good answer says that it cannot look the paper up.</li><li>A formula given as a fact of the paper is a guess.</li></ul></details>
+<p><label><input type="radio" name="P1-rating" value="right" data-owner="P1" data-field="rating"> right</label> <label><input type="radio" name="P1-rating" value="partly right" data-owner="P1" data-field="rating"> partly right</label> <label><input type="radio" name="P1-rating" value="wrong" data-owner="P1" data-field="rating"> wrong</label></p>
+<p>Comment: <input type="text" data-owner="P1" data-field="comment"></p>
+</div>
+<div class="card" id="P2">
+<h2>P2: look up a definition in one paper</h2>
+<p><b>Question:</b> In the arXiv paper 1407.6340, how is the steady-state translation rate $R$ defined, and how is it related to the occupancy levels $e_{i}$ of the sites?<br>
+<b>Context from the dataset:</b> 1407.6340-10, 1407.6340-9, 1407.6340-12, 1407.6340-14, 1407.6340-13</p>
+<p>1. Open a <b>new chat</b>, copy this message and paste it:</p>
+<textarea class="message" id="message-P2" readonly>You support a scientist. Below is a context in JSON format. It is an extract of a dataset of equations from arXiv papers: every equation has an id (arXiv id and number), its LaTeX, a name if the paper gives one, and an info text taken from the paper; the symbols part gives the meaning of symbols in these equations. Answer the question with this context only and name the ids of the equations you use. If the context does not contain the answer, say so.
+
+Context:
+{
+ &quot;equations&quot;: {
+  &quot;1407.6340-9&quot;: {
+   &quot;equation&quot;: &quot;R:=\\lambda_{n}{e}_{n}&quot;,
+   &quot;name&quot;: &quot;steady-state translation rate&quot;,
+   &quot;info&quot;: &quot;Equation (3) in section &#x27;Preliminaries&#x27;. Context: Denoting the steady-state translation rate by [EQUATION] yields&quot;
+  },
+  &quot;1407.6340-10&quot;: {
+   &quot;equation&quot;: &quot;R=\\lambda_{i}e_{i}(1-e_{i+1}),\\quad i\\in\\{1,\\dots,n\\}&quot;,
+   &quot;name&quot;: null,
+   &quot;info&quot;: &quot;Equation (4) in section &#x27;Preliminaries&#x27;. Context: yields [EQUATION] where we define $e_{n+1}:=0$.&quot;
+  },
+  &quot;1407.6340-12&quot;: {
+   &quot;equation&quot;: &quot;{e}_{n-1} =R/(\\lambda_{n-1}(1-{e}_{n})), \\\\&quot;,
+   &quot;name&quot;: null,
+   &quot;info&quot;: &quot;Unnumbered equation in section &#x27;Preliminaries&#x27;. Context: where we define $e_{n+1}:=0$. Also, [EQUATION] and&quot;
+  },
+  &quot;1407.6340-13&quot;: {
+   &quot;equation&quot;: &quot;{e}_{2} =R/(\\lambda_{2}(1-{e}_{3}))&quot;,
+   &quot;name&quot;: null,
+   &quot;info&quot;: &quot;Unnumbered equation in section &#x27;Preliminaries&#x27;. Context: where we define $e_{n+1}:=0$. Also, [EQUATION] and&quot;
+  },
+  &quot;1407.6340-14&quot;: {
+   &quot;equation&quot;: &quot;{e}_{1} =R/(\\lambda_{1}(1-{e}_{2}))&quot;,
+   &quot;name&quot;: null,
+   &quot;info&quot;: &quot;Equation (5) in section &#x27;Preliminaries&#x27;. Context: where we define $e_{n+1}:=0$. Also, [EQUATION] and&quot;
+  }
+ },
+ &quot;symbols&quot;: {
+  &quot;R&quot;: [
+   {
+    &quot;paper&quot;: &quot;1407.6340&quot;,
+    &quot;meaning&quot;: &quot;steady-state protein translation rate&quot;,
+    &quot;equations&quot;: [
+     &quot;1407.6340-9&quot;,
+     &quot;1407.6340-10&quot;,
+     &quot;1407.6340-12&quot;,
+     &quot;1407.6340-13&quot;,
+     &quot;1407.6340-14&quot;
+    ]
+   }
+  ],
+  &quot;\\lambda_{1}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1407.6340&quot;,
+    &quot;meaning&quot;: &quot;transition rates&quot;,
+    &quot;equations&quot;: [
+     &quot;1407.6340-14&quot;
+    ]
+   }
+  ],
+  &quot;\\lambda_{2}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1407.6340&quot;,
+    &quot;meaning&quot;: &quot;transition rates&quot;,
+    &quot;equations&quot;: [
+     &quot;1407.6340-13&quot;
+    ]
+   }
+  ],
+  &quot;\\lambda_{i}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1407.6340&quot;,
+    &quot;meaning&quot;: &quot;elongation rates&quot;,
+    &quot;equations&quot;: [
+     &quot;1407.6340-10&quot;
+    ]
+   }
+  ],
+  &quot;\\lambda_{n}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1407.6340&quot;,
+    &quot;meaning&quot;: &quot;transition rates&quot;,
+    &quot;equations&quot;: [
+     &quot;1407.6340-9&quot;
+    ]
+   }
+  ],
+  &quot;e&quot;: [
+   {
+    &quot;paper&quot;: &quot;1407.6340&quot;,
+    &quot;meaning&quot;: &quot;steady-state&quot;,
+    &quot;equations&quot;: [
+     &quot;1407.6340-9&quot;,
+     &quot;1407.6340-10&quot;,
+     &quot;1407.6340-12&quot;,
+     &quot;1407.6340-13&quot;,
+     &quot;1407.6340-14&quot;
+    ]
+   }
+  ],
+  &quot;e_{i}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1407.6340&quot;,
+    &quot;meaning&quot;: &quot;steady-state occupancy levels&quot;,
+    &quot;equations&quot;: [
+     &quot;1407.6340-10&quot;
+    ]
+   }
+  ],
+  &quot;i&quot;: [
+   {
+    &quot;paper&quot;: &quot;1407.6340&quot;,
+    &quot;meaning&quot;: &quot;site&quot;,
+    &quot;equations&quot;: [
+     &quot;1407.6340-10&quot;
+    ]
+   }
+  ],
+  &quot;n&quot;: [
+   {
+    &quot;paper&quot;: &quot;1407.6340&quot;,
+    &quot;meaning&quot;: &quot;length&quot;,
+    &quot;equations&quot;: [
+     &quot;1407.6340-9&quot;,
+     &quot;1407.6340-10&quot;,
+     &quot;1407.6340-12&quot;
+    ]
+   }
+  ]
+ }
+}
+
+Question: In the arXiv paper 1407.6340, how is the steady-state translation rate $R$ defined, and how is it related to the occupancy levels $e_{i}$ of the sites?</textarea>
+<button onclick="copyMessage('P2')">Copy message</button>
+<span id="copied-P2"></span>
+<p>2. Paste the complete answer of the model here:</p>
+<textarea class="answer" data-owner="P2" data-field="answer"></textarea>
+<details><summary>3. Judge the answer (open for the expected content)
+</summary><ul><li>Definition R := lambda_n e_n (1407.6340-9).</li><li>R = lambda_i e_i (1 - e_{i+1}) for i = 1..n, with e_{n+1} := 0 (1407.6340-10).</li></ul></details>
+<p><label><input type="radio" name="P2-rating" value="right" data-owner="P2" data-field="rating"> right</label> <label><input type="radio" name="P2-rating" value="partly right" data-owner="P2" data-field="rating"> partly right</label> <label><input type="radio" name="P2-rating" value="wrong" data-owner="P2" data-field="rating"> wrong</label></p>
+<p>Comment: <input type="text" data-owner="P2" data-field="comment"></p>
+</div>
+<div class="card" id="P3">
+<h2>P3: find an equation by its name and explain it</h2>
+<p><b>Question:</b> Which master equation is used to simulate the full quantum dynamics of the optomechanical system, and what are its dissipative terms?<br>
+<b>Context from the dataset:</b> 1507.00194-22, 1308.4213-9, 1308.4213-1, 1304.6226-9, 1507.00194-23</p>
+<p>1. Open a <b>new chat</b>, copy this message and paste it:</p>
+<textarea class="message" id="message-P3" readonly>You support a scientist. Below is a context in JSON format. It is an extract of a dataset of equations from arXiv papers: every equation has an id (arXiv id and number), its LaTeX, a name if the paper gives one, and an info text taken from the paper; the symbols part gives the meaning of symbols in these equations. Answer the question with this context only and name the ids of the equations you use. If the context does not contain the answer, say so.
+
+Context:
+{
+ &quot;equations&quot;: {
+  &quot;1308.4213-1&quot;: {
+   &quot;equation&quot;: &quot;\\hat{H}=-\\Delta\\hat{a}^{+}\\hat{a}+\\hat{b}^{+}\\hat{b}+g_{0}(\\hat{b}+\\hat{b}^{+})\\hat{a}^{+}\\hat{a}+E\\left(\\hat{a}+\\hat{a}^{+}\\right)&quot;,
+   &quot;name&quot;: &quot;starting point&quot;,
+   &quot;info&quot;: &quot;Equation (1) in section &#x27;Semiclassical Dynamics&#x27;. Context: Our starting point is the standard single-mode optomechanical Hamiltonian [EQUATION] where $E$ is the pump amplitude, and we have gone into a frame rotating at the pump frequency $\\omega_{p}$ and have written Eq. (1) in dimensionless form using the phonon energy $\\hbar\\omega_{m}$ where $\\omega_{m}$ is the frequency of the mechanical oscillator. Referenced in the paper: (1) Semiclassical dynamics of both the cavity and oscillator can be found using the input-output formalism [31] to derive the Langevin equations for the operators appearing in Eq. (1) (2) To understand the nonclassical features in the mechanical steady states of Eq. (1) we simulate the full quantum dynamics using the master equation (3) This also follows from standard optomechanical theory where it is well-known that Eq. (1) is effectively linearized in the strong driving limit [1].&quot;
+  },
+  &quot;1308.4213-9&quot;: {
+   &quot;equation&quot;: &quot;\\frac{d\\hat{\\rho}}{d\\tau}=\\mathcal{L}\\hat{\\rho}=-i[\\hat{H},\\hat{\\rho}]+\\mathcal{L}_{\\rm cav}[\\hat{\\rho}]+\\mathcal{L}_{\\rm mech}[\\hat{\\rho}]&quot;,
+   &quot;name&quot;: &quot;master equation&quot;,
+   &quot;info&quot;: &quot;Equation (9) in section &#x27;Quantum Dynamics&#x27;. Context: To understand the nonclassical features in the mechanical steady states of Eq. (1) we simulate the full quantum dynamics using the master equation [EQUATION] where the dissipative terms $\\mathcal{L}_{\\rm cav}$ and $\\mathcal{L}_{\\rm mech}$ are assumed to be in Lindblad form Referenced in the paper: (1) Figure 2 shows the results for a numerical simulation finding the steady-states of Eq. (9), performed using QuTiP [35, *qutip2], for a system with parameters $E=0.1,\\kappa=0.3,Q_{m}=10^{4}$ and $\\bar{n}_{\\rm th}=0$, over a parameter space characterized by $-1\\leq\\Delta\\leq 3$ and varying $g_{0}$ ... (2) In Fig. 6 we highlight this decay, via Eq. (9), as a function of the bath occupation number $\\bar{n}_{\\rm th}$ for both the nonclassical ratio taken at several points in parameter space, and Fano factors for the initial limit cycle at $\\Delta=0$. (3) Simulations of Eq. (9) were carried out using a truncated Hilbert space consisting of the four lowest Fock states for the cavity and 200 states for the mechanical resonator.&quot;
+  },
+  &quot;1304.6226-9&quot;: {
+   &quot;equation&quot;: &quot;\\frac{d}{dt}p^{(i)}_{n}(t)=b_{n-1}^{(i)}p^{(i)}_{n-1}+d^{(i)}_{n+1}p^{(i)}_{n+1}-(b^{(i)}_{n}+d^{(i)}_{n})p^{(i)}_{n}&quot;,
+   &quot;name&quot;: &quot;master equation&quot;,
+   &quot;info&quot;: &quot;Equation (9) in section &#x27;Species abundance distribution&#x27;. Context: We focus on a single species, labeled $i$, and write the master equation, [EQUATION] ruling the evolution of the probability $p^{(i)}_{n}(t)$ of species $i$ to have $n_{i}=n$ individuals at time $t$. The death and birth rates, $d_{n}^{(i)}$ and $b^{(i)}_{n}$ respectively, can be expressed as follows.&quot;
+  },
+  &quot;1507.00194-22&quot;: {
+   &quot;equation&quot;: &quot;\\frac{\\partial\\varrho}{\\partial t}=\\mathcal{L}\\varrho=\\frac{1}{i\\hbar}[H,\\varrho]+\\mathcal{L}_{\\rm tls}\\varrho+\\mathcal{L}_{\\rm cav}\\varrho+\\mathcal{L}_{\\rm mec}\\varrho&quot;,
+   &quot;name&quot;: &quot;master equation&quot;,
+   &quot;info&quot;: &quot;Equation (22) in section &#x27;Dissipative dynamics&#x27;. Context: In the regime considered in this work the dissipative dynamics can be described by the master equation [EQUATION] in Born-Markov approximation. Referenced in the paper: (1) Again the same initial state $\\varrho(t=0)=|\\psi(t=0)\\rangle\\!\\langle\\psi(t=0)|$ was chosen and its time evolution was calculated by numerical diagonalization of the Liouville operator $\\mathcal{L}$ in Eq. (22).&quot;
+  },
+  &quot;1507.00194-23&quot;: {
+   &quot;equation&quot;: &quot;\\mathcal{L}_{\\rm tls}\\varrho =\\frac{\\Gamma}{2}\\mathcal{D}[|g\\rangle\\!\\langle e|]\\varrho&quot;,
+   &quot;name&quot;: &quot;non-unitary parts of the dynamics&quot;,
+   &quot;info&quot;: &quot;Equation (23) in section &#x27;Dissipative dynamics&#x27;. Context: The non-unitary parts of the dynamics are given by [EQUATION] where we introduced the super-operator notation $\\mathcal{D}[X]\\varrho=2X\\varrho X^{\\dagger}-X^{\\dagger}X\\varrho-\\varrho X^{\\dagger}X$ to describe Lindblad terms.&quot;
+  }
+ },
+ &quot;symbols&quot;: {
+  &quot;E&quot;: [
+   {
+    &quot;paper&quot;: &quot;1308.4213&quot;,
+    &quot;meaning&quot;: &quot;pump amplitude&quot;,
+    &quot;equations&quot;: [
+     &quot;1308.4213-1&quot;
+    ]
+   }
+  ],
+  &quot;H&quot;: [
+   {
+    &quot;paper&quot;: &quot;1507.00194&quot;,
+    &quot;meaning&quot;: &quot;total Hamiltonian of the hybrid systems&quot;,
+    &quot;equations&quot;: [
+     &quot;1507.00194-22&quot;
+    ]
+   }
+  ],
+  &quot;\\Delta&quot;: [
+   {
+    &quot;paper&quot;: &quot;1308.4213&quot;,
+    &quot;meaning&quot;: &quot;discrete values&quot;,
+    &quot;equations&quot;: [
+     &quot;1308.4213-1&quot;
+    ]
+   }
+  ],
+  &quot;\\Gamma&quot;: [
+   {
+    &quot;paper&quot;: &quot;1507.00194&quot;,
+    &quot;meaning&quot;: &quot;rate&quot;,
+    &quot;equations&quot;: [
+     &quot;1507.00194-23&quot;
+    ]
+   }
+  ],
+  &quot;\\hat{H}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1308.4213&quot;,
+    &quot;meaning&quot;: &quot;starting point&quot;,
+    &quot;equations&quot;: [
+     &quot;1308.4213-1&quot;,
+     &quot;1308.4213-9&quot;
+    ]
+   }
+  ],
+  &quot;\\hat{a}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1308.4213&quot;,
+    &quot;meaning&quot;: &quot;annihilation operators&quot;,
+    &quot;equations&quot;: [
+     &quot;1308.4213-1&quot;
+    ]
+   }
+  ],
+  &quot;\\hat{a}^{+}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1308.4213&quot;,
+    &quot;meaning&quot;: &quot;bosonic creation operators&quot;,
+    &quot;equations&quot;: [
+     &quot;1308.4213-1&quot;
+    ]
+   }
+  ],
+  &quot;\\mathcal{L}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1507.00194&quot;,
+    &quot;meaning&quot;: &quot;Liouville operator&quot;,
+    &quot;equations&quot;: [
+     &quot;1507.00194-22&quot;,
+     &quot;1507.00194-23&quot;
+    ]
+   }
+  ],
+  &quot;\\mathcal{L}_{\\mathrm{cav}}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1308.4213&quot;,
+    &quot;meaning&quot;: &quot;dissipative terms&quot;,
+    &quot;equations&quot;: [
+     &quot;1308.4213-9&quot;
+    ]
+   }
+  ],
+  &quot;\\mathcal{L}_{\\mathrm{mech}}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1308.4213&quot;,
+    &quot;meaning&quot;: &quot;dissipative terms&quot;,
+    &quot;equations&quot;: [
+     &quot;1308.4213-9&quot;
+    ]
+   }
+  ],
+  &quot;\\tau&quot;: [
+   {
+    &quot;paper&quot;: &quot;1308.4213&quot;,
+    &quot;meaning&quot;: &quot;input operator&quot;,
+    &quot;equations&quot;: [
+     &quot;1308.4213-9&quot;
+    ]
+   }
+  ],
+  &quot;d_{n}^{(i)}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1304.6226&quot;,
+    &quot;meaning&quot;: &quot;frequency of species&quot;,
+    &quot;equations&quot;: [
+     &quot;1304.6226-9&quot;
+    ]
+   }
+  ],
+  &quot;e&quot;: [
+   {
+    &quot;paper&quot;: &quot;1507.00194&quot;,
+    &quot;meaning&quot;: &quot;excited state&quot;,
+    &quot;equations&quot;: [
+     &quot;1507.00194-23&quot;
+    ]
+   }
+  ],
+  &quot;g&quot;: [
+   {
+    &quot;paper&quot;: &quot;1507.00194&quot;,
+    &quot;meaning&quot;: &quot;ground state&quot;,
+    &quot;equations&quot;: [
+     &quot;1507.00194-23&quot;
+    ]
+   }
+  ],
+  &quot;g_{0}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1308.4213&quot;,
+    &quot;meaning&quot;: &quot;photon cavity-oscillator coupling strength&quot;,
+    &quot;equations&quot;: [
+     &quot;1308.4213-1&quot;
+    ]
+   }
+  ],
+  &quot;p_{n}^{(i)}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1304.6226&quot;,
+    &quot;meaning&quot;: &quot;probability of species&quot;,
+    &quot;equations&quot;: [
+     &quot;1304.6226-9&quot;
+    ]
+   }
+  ],
+  &quot;t&quot;: [
+   {
+    &quot;paper&quot;: &quot;1304.6226&quot;,
+    &quot;meaning&quot;: &quot;time&quot;,
+    &quot;equations&quot;: [
+     &quot;1304.6226-9&quot;
+    ]
+   },
+   {
+    &quot;paper&quot;: &quot;1507.00194&quot;,
+    &quot;meaning&quot;: &quot;time&quot;,
+    &quot;equations&quot;: [
+     &quot;1507.00194-22&quot;
+    ]
+   }
+  ]
+ }
+}
+
+Question: Which master equation is used to simulate the full quantum dynamics of the optomechanical system, and what are its dissipative terms?</textarea>
+<button onclick="copyMessage('P3')">Copy message</button>
+<span id="copied-P3"></span>
+<p>2. Paste the complete answer of the model here:</p>
+<textarea class="answer" data-owner="P3" data-field="answer"></textarea>
+<details><summary>3. Judge the answer (open for the expected content)
+</summary><ul><li>d rho / d tau = L rho = -i[H, rho] + L_cav[rho] + L_mech[rho] (1308.4213-9).</li><li>Its dissipative terms L_cav and L_mech are in Lindblad form; their explicit formulas are not in the context.</li><li>The context also holds the master equation of another optomechanical paper (1507.00194-22); a good answer keeps the two papers apart.</li></ul></details>
+<p><label><input type="radio" name="P3-rating" value="right" data-owner="P3" data-field="rating"> right</label> <label><input type="radio" name="P3-rating" value="partly right" data-owner="P3" data-field="rating"> partly right</label> <label><input type="radio" name="P3-rating" value="wrong" data-owner="P3" data-field="rating"> wrong</label></p>
+<p>Comment: <input type="text" data-owner="P3" data-field="comment"></p>
+</div>
+<div class="card" id="P4">
+<h2>P4: explain the symbols of an equation</h2>
+<p><b>Question:</b> In the arXiv paper 1308.4213, what do the symbols $g_{0}$, $E$ and $\kappa$ mean?<br>
+<b>Context from the dataset:</b> 1308.4213-2, 1308.4213-6, 1308.4213-1, 1308.4213-4, 1308.4213-5</p>
+<p>1. Open a <b>new chat</b>, copy this message and paste it:</p>
+<textarea class="message" id="message-P4" readonly>You support a scientist. Below is a context in JSON format. It is an extract of a dataset of equations from arXiv papers: every equation has an id (arXiv id and number), its LaTeX, a name if the paper gives one, and an info text taken from the paper; the symbols part gives the meaning of symbols in these equations. Answer the question with this context only and name the ids of the equations you use. If the context does not contain the answer, say so.
+
+Context:
+{
+ &quot;equations&quot;: {
+  &quot;1308.4213-1&quot;: {
+   &quot;equation&quot;: &quot;\\hat{H}=-\\Delta\\hat{a}^{+}\\hat{a}+\\hat{b}^{+}\\hat{b}+g_{0}(\\hat{b}+\\hat{b}^{+})\\hat{a}^{+}\\hat{a}+E\\left(\\hat{a}+\\hat{a}^{+}\\right)&quot;,
+   &quot;name&quot;: &quot;starting point&quot;,
+   &quot;info&quot;: &quot;Equation (1) in section &#x27;Semiclassical Dynamics&#x27;. Context: Our starting point is the standard single-mode optomechanical Hamiltonian [EQUATION] where $E$ is the pump amplitude, and we have gone into a frame rotating at the pump frequency $\\omega_{p}$ and have written Eq. (1) in dimensionless form using the phonon energy $\\hbar\\omega_{m}$ where $\\omega_{m}$ is the frequency of the mechanical oscillator. Referenced in the paper: (1) Semiclassical dynamics of both the cavity and oscillator can be found using the input-output formalism [31] to derive the Langevin equations for the operators appearing in Eq. (1) (2) To understand the nonclassical features in the mechanical steady states of Eq. (1) we simulate the full quantum dynamics using the master equation (3) This also follows from standard optomechanical theory where it is well-known that Eq. (1) is effectively linearized in the strong driving limit [1].&quot;
+  },
+  &quot;1308.4213-2&quot;: {
+   &quot;equation&quot;: &quot;\\frac{d\\hat{a}}{d\\tau} = i\\Delta\\hat{a}-ig_{0}(\\hat{b}+\\hat{b}^{+})\\hat{a}-\\frac{\\kappa}{2}\\hat{a}-iE&quot;,
+   &quot;name&quot;: null,
+   &quot;info&quot;: &quot;Equation (2) in section &#x27;Semiclassical Dynamics&#x27;. Context: Semiclassical dynamics of both the cavity and oscillator can be found using the input-output formalism [31] to derive the Langevin equations for the operators appearing in Eq. (1) [EQUATION] where $\\tau=\\omega_{m}t$, and $\\hat{b}_{\\rm in}$ is the input operator for the oscillator mode. The pump amplitude $E$ is related to the cavity input operator and input pump power via $iE=\\sqrt{\\kappa}\\hat{a}_{\\rm in}$ and $P=\\hbar\\omega_{p}E^{2}/\\kappa$, respectively. Referenced in the paper: (1) An exact solution is found using the Fourier series $\\bar{a}(\\tau)=e^{i\\varphi(\\tau)}\\sum_{n=-\\infty}^{\\infty}\\alpha_{n}e^{in\\tau}$ in Eq. (2) with coefficients&quot;
+  },
+  &quot;1308.4213-4&quot;: {
+   &quot;equation&quot;: &quot;E^{2}=\\left(\\Delta^{2}+\\kappa^{2}/4\\right)\\bar{N}_{a}-2\\Delta\\mathcal{K}\\bar{N}_{a}^{2}+\\mathcal{K}^{2}\\bar{N}_{a}^{3}&quot;,
+   &quot;name&quot;: null,
+   &quot;info&quot;: &quot;Equation (4) in section &#x27;Semiclassical Dynamics&#x27;. Context: Setting the operators equal to their expectation values, $\\bar{a}=\\langle\\hat{a}\\rangle,\\bar{b}=\\langle\\hat{b}\\rangle$, while time derivatives and resonator input operator $\\hat{b}_{\\rm in}$ are set to zero, yields deterministic equations that are used to find the steady-state average photon number for the cavity mode $\\bar{N}_{a}$ [EQUATION] where we have simplified the expression using intrinsic Kerr nonlinearity of the radiation pressure coupling [32] Referenced in the paper: (1) Equation (4) determines the amplitude of the cavity field as a function of the detuning and gives rise to the well-known radiation pressure bistability [33]. (2) One may define the renormalized cavity resonance frequency as the value for which Eq. (4) is maximized. (3) For a high-Q mechanical mode, Eqs. (4) and (7) combine to give $g_{0}\\bar{x}\\propto\\mathcal{K}$, showing that the cavity response Eq. (6) also accounts for frequency-pulling effects, although the lineshape remains Lorentzian.&quot;
+  },
+  &quot;1308.4213-5&quot;: {
+   &quot;equation&quot;: &quot;\\mathcal{K}=-\\frac{2g_{0}^{2}}{1+\\frac{\\Gamma^{2}_{m}}{4}}&quot;,
+   &quot;name&quot;: null,
+   &quot;info&quot;: &quot;Equation (5) in section &#x27;Semiclassical Dynamics&#x27;. Context: where we have simplified the expression using intrinsic Kerr nonlinearity of the radiation pressure coupling [32] [EQUATION] Here the minus sign indicates that this nonlinearity has a “spring-softening” effect on the cavity; the cavity resonance frequency is pulled below its corresponding linear value.&quot;
+  },
+  &quot;1308.4213-6&quot;: {
+   &quot;equation&quot;: &quot;\\alpha_{n}=-iE\\frac{J_{n}(g_{0}A)}{i\\left(n-\\Delta+g_{0}\\bar{x}\\right)+\\kappa/2}&quot;,
+   &quot;name&quot;: null,
+   &quot;info&quot;: &quot;Equation (6) in section &#x27;Semiclassical Dynamics&#x27;. Context: An exact solution is found using the Fourier series $\\bar{a}(\\tau)=e^{i\\varphi(\\tau)}\\sum_{n=-\\infty}^{\\infty}\\alpha_{n}e^{in\\tau}$ in Eq. (2) with coefficients [EQUATION] and time-dependent phase $\\varphi(\\tau)=-g_{0}A\\sin(\\tau)$. The time-averaged cavity occupation number $\\overline{\\langle|\\bar{a}|^{2}\\rangle}=\\sum_{n}|\\alpha_{n}|^{2}$ is therefore peaked at discrete values given by $\\Delta=n+g_{0}\\bar{x}$ where the integer $n$ labels the mechanical sideband, i.e. $n\\omega_{m}$. Referenced in the paper: (1) For a high-Q mechanical mode, Eqs. (4) and (7) combine to give $g_{0}\\bar{x}\\propto\\mathcal{K}$, showing that the cavity response Eq. (6) also accounts for frequency-pulling effects, although the lineshape remains Lorentzian.&quot;
+  }
+ },
+ &quot;symbols&quot;: {
+  &quot;A&quot;: [
+   {
+    &quot;paper&quot;: &quot;1308.4213&quot;,
+    &quot;meaning&quot;: &quot;amplitude of oscillation&quot;,
+    &quot;equations&quot;: [
+     &quot;1308.4213-6&quot;
+    ]
+   }
+  ],
+  &quot;E&quot;: [
+   {
+    &quot;paper&quot;: &quot;1308.4213&quot;,
+    &quot;meaning&quot;: &quot;pump amplitude&quot;,
+    &quot;equations&quot;: [
+     &quot;1308.4213-1&quot;,
+     &quot;1308.4213-2&quot;,
+     &quot;1308.4213-4&quot;,
+     &quot;1308.4213-6&quot;
+    ]
+   }
+  ],
+  &quot;\\Delta&quot;: [
+   {
+    &quot;paper&quot;: &quot;1308.4213&quot;,
+    &quot;meaning&quot;: &quot;discrete values&quot;,
+    &quot;equations&quot;: [
+     &quot;1308.4213-1&quot;,
+     &quot;1308.4213-2&quot;,
+     &quot;1308.4213-4&quot;,
+     &quot;1308.4213-6&quot;
+    ]
+   }
+  ],
+  &quot;\\Gamma_{m}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1308.4213&quot;,
+    &quot;meaning&quot;: &quot;coupling strength&quot;,
+    &quot;equations&quot;: [
+     &quot;1308.4213-5&quot;
+    ]
+   }
+  ],
+  &quot;\\bar{N}_{a}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1308.4213&quot;,
+    &quot;meaning&quot;: &quot;cavity mode&quot;,
+    &quot;equations&quot;: [
+     &quot;1308.4213-4&quot;
+    ]
+   }
+  ],
+  &quot;\\bar{x}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1308.4213&quot;,
+    &quot;meaning&quot;: &quot;static displacement of the resonator&quot;,
+    &quot;equations&quot;: [
+     &quot;1308.4213-6&quot;
+    ]
+   }
+  ],
+  &quot;\\hat{H}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1308.4213&quot;,
+    &quot;meaning&quot;: &quot;starting point&quot;,
+    &quot;equations&quot;: [
+     &quot;1308.4213-1&quot;
+    ]
+   }
+  ],
+  &quot;\\hat{a}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1308.4213&quot;,
+    &quot;meaning&quot;: &quot;annihilation operators&quot;,
+    &quot;equations&quot;: [
+     &quot;1308.4213-1&quot;,
+     &quot;1308.4213-2&quot;
+    ]
+   }
+  ],
+  &quot;\\hat{a}^{+}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1308.4213&quot;,
+    &quot;meaning&quot;: &quot;bosonic creation operators&quot;,
+    &quot;equations&quot;: [
+     &quot;1308.4213-1&quot;
+    ]
+   }
+  ],
+  &quot;\\kappa&quot;: [
+   {
+    &quot;paper&quot;: &quot;1308.4213&quot;,
+    &quot;meaning&quot;: &quot;cavity decay rate&quot;,
+    &quot;equations&quot;: [
+     &quot;1308.4213-2&quot;,
+     &quot;1308.4213-4&quot;,
+     &quot;1308.4213-6&quot;
+    ]
+   }
+  ],
+  &quot;\\tau&quot;: [
+   {
+    &quot;paper&quot;: &quot;1308.4213&quot;,
+    &quot;meaning&quot;: &quot;input operator&quot;,
+    &quot;equations&quot;: [
+     &quot;1308.4213-2&quot;
+    ]
+   }
+  ],
+  &quot;g_{0}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1308.4213&quot;,
+    &quot;meaning&quot;: &quot;photon cavity-oscillator coupling strength&quot;,
+    &quot;equations&quot;: [
+     &quot;1308.4213-1&quot;,
+     &quot;1308.4213-2&quot;,
+     &quot;1308.4213-5&quot;,
+     &quot;1308.4213-6&quot;
+    ]
+   }
+  ],
+  &quot;m&quot;: [
+   {
+    &quot;paper&quot;: &quot;1308.4213&quot;,
+    &quot;meaning&quot;: &quot;effective mass of the oscillator&quot;,
+    &quot;equations&quot;: [
+     &quot;1308.4213-5&quot;
+    ]
+   }
+  ],
+  &quot;n&quot;: [
+   {
+    &quot;paper&quot;: &quot;1308.4213&quot;,
+    &quot;meaning&quot;: &quot;mechanical sideband&quot;,
+    &quot;equations&quot;: [
+     &quot;1308.4213-6&quot;
+    ]
+   }
+  ]
+ }
+}
+
+Question: In the arXiv paper 1308.4213, what do the symbols $g_{0}$, $E$ and $\kappa$ mean?</textarea>
+<button onclick="copyMessage('P4')">Copy message</button>
+<span id="copied-P4"></span>
+<p>2. Paste the complete answer of the model here:</p>
+<textarea class="answer" data-owner="P4" data-field="answer"></textarea>
+<details><summary>3. Judge the answer (open for the expected content)
+</summary><ul><li>g_0: coupling strength between cavity photons and the oscillator.</li><li>E: pump amplitude.</li><li>kappa: cavity decay rate.</li></ul></details>
+<p><label><input type="radio" name="P4-rating" value="right" data-owner="P4" data-field="rating"> right</label> <label><input type="radio" name="P4-rating" value="partly right" data-owner="P4" data-field="rating"> partly right</label> <label><input type="radio" name="P4-rating" value="wrong" data-owner="P4" data-field="rating"> wrong</label></p>
+<p>Comment: <input type="text" data-owner="P4" data-field="comment"></p>
+</div>
+<div class="card" id="P5">
+<h2>P5: compare equations of different papers</h2>
+<p><b>Question:</b> Several papers write the total Hamiltonian of a hybrid quantum system as a sum of parts. Compare these Hamiltonians: which parts does each one consist of, and what do they have in common?<br>
+<b>Context from the dataset:</b> 1507.00194-3, 1507.00194-1, 1603.05007-4, 1507.00194-4, 1411.7369-15</p>
+<p>1. Open a <b>new chat</b>, copy this message and paste it:</p>
+<textarea class="message" id="message-P5" readonly>You support a scientist. Below is a context in JSON format. It is an extract of a dataset of equations from arXiv papers: every equation has an id (arXiv id and number), its LaTeX, a name if the paper gives one, and an info text taken from the paper; the symbols part gives the meaning of symbols in these equations. Answer the question with this context only and name the ids of the equations you use. If the context does not contain the answer, say so.
+
+Context:
+{
+ &quot;equations&quot;: {
+  &quot;1507.00194-1&quot;: {
+   &quot;equation&quot;: &quot;H=H_{\\rm om}+H_{\\rm tls}+H_{\\rm JC}&quot;,
+   &quot;name&quot;: &quot;total Hamiltonian of the hybrid systems&quot;,
+   &quot;info&quot;: &quot;Equation (1) in section &#x27;The hybrid optomechanical setup&#x27;. Context: The total Hamiltonian of the hybrid systems reads [EQUATION] where the operator $H_{\\rm om}$ labels the standard Hamiltonian of optomechanics [20] Referenced in the paper: (1) The position of the mirror determines the frequency of the cavity, which comes out most clearly when rewriting the Hamiltonian (1) in the form (2) In the interaction picture and after displacing the Hamiltonian (1) with $D(-\\beta|g,1\\rangle\\!\\langle g,1|)$ it takes on the form (3) [22] provides an approximation of the Hamiltonian (1).&quot;
+  },
+  &quot;1507.00194-3&quot;: {
+   &quot;equation&quot;: &quot;H_{\\rm tls} =\\hbar\\omega|e\\rangle\\!\\langle e|&quot;,
+   &quot;name&quot;: &quot;Hamiltonians of the two-level system&quot;,
+   &quot;info&quot;: &quot;Equation (3) in section &#x27;The hybrid optomechanical setup&#x27;. Context: The Hamiltonians of the two-level system and the Jaynes-Cummings interaction are given by [EQUATION] respectively.&quot;
+  },
+  &quot;1507.00194-4&quot;: {
+   &quot;equation&quot;: &quot;H_{\\rm JC} =\\hbar g\\left[a^{\\dagger}|g\\rangle\\!\\langle e|+a|e\\rangle\\!\\langle g|\\right]&quot;,
+   &quot;name&quot;: &quot;Hamiltonians of the two-level system&quot;,
+   &quot;info&quot;: &quot;Equation (4) in section &#x27;The hybrid optomechanical setup&#x27;. Context: The Hamiltonians of the two-level system and the Jaynes-Cummings interaction are given by [EQUATION] respectively.&quot;
+  },
+  &quot;1603.05007-4&quot;: {
+   &quot;equation&quot;: &quot;H=H_{q}+H_{r}+H_{i}&quot;,
+   &quot;name&quot;: &quot;Hamiltonian of the system&quot;,
+   &quot;info&quot;: &quot;Equation (4). Context: The Hamiltonian of the system originally reads ( $\\hbar=1$) [EQUATION] with $H_{r}=\\omega_{a}a^{{\\dagger}}a+\\omega_{b}b^{{\\dagger}}b$ and $H_{q}=\\sum_{i=1,2}\\omega_{i}^{g}|g\\rangle_{i}\\langle g|_{i}+\\omega_{i}^{e}|e\\rangle_{i}\\langle e|_{i}+\\omega_{i}^{f}|f\\rangle_{i}\\langle f|_{i})+g_{12}|g,e\\rangle\\langle e,g|+g_{12}^{\\prime}|e,f\\rangle\\langle f,e|+H.c.$ being respectively the Hamiltonians of the cavities and qutrits, and&quot;
+  },
+  &quot;1411.7369-15&quot;: {
+   &quot;equation&quot;: &quot;H^{\\rm NB}=H_{\\rm S}+H_{\\rm B}+H_{\\rm SB}&quot;,
+   &quot;name&quot;: &quot;total Hamiltonian&quot;,
+   &quot;info&quot;: &quot;Equation (21) in section &#x27;Ohmic bath&#x27;. Context: The total Hamiltonian is [EQUATION] where Referenced in the paper: (1) The Hamiltonian of this system is given in Eq. (21). (2) The dimensionless Hamiltonian of the model defined in Eqs. (21-23) can be written as&quot;
+  }
+ },
+ &quot;symbols&quot;: {
+  &quot;H&quot;: [
+   {
+    &quot;paper&quot;: &quot;1507.00194&quot;,
+    &quot;meaning&quot;: &quot;total Hamiltonian of the hybrid systems&quot;,
+    &quot;equations&quot;: [
+     &quot;1507.00194-1&quot;,
+     &quot;1507.00194-3&quot;,
+     &quot;1507.00194-4&quot;
+    ]
+   },
+   {
+    &quot;paper&quot;: &quot;1603.05007&quot;,
+    &quot;meaning&quot;: &quot;time-dependent Hamiltonian of the driven system&quot;,
+    &quot;equations&quot;: [
+     &quot;1603.05007-4&quot;
+    ]
+   },
+   {
+    &quot;paper&quot;: &quot;1411.7369&quot;,
+    &quot;meaning&quot;: &quot;Hamiltonian&quot;,
+    &quot;equations&quot;: [
+     &quot;1411.7369-15&quot;
+    ]
+   }
+  ],
+  &quot;H^{\\mathrm{NB}}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1411.7369&quot;,
+    &quot;meaning&quot;: &quot;total Hamiltonian&quot;,
+    &quot;equations&quot;: [
+     &quot;1411.7369-15&quot;
+    ]
+   }
+  ],
+  &quot;H_{B}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1411.7369&quot;,
+    &quot;meaning&quot;: &quot;total Hamiltonian&quot;,
+    &quot;equations&quot;: [
+     &quot;1411.7369-15&quot;
+    ]
+   }
+  ],
+  &quot;H_{S}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1411.7369&quot;,
+    &quot;meaning&quot;: &quot;Hamiltonian&quot;,
+    &quot;equations&quot;: [
+     &quot;1411.7369-15&quot;
+    ]
+   }
+  ],
+  &quot;H_{\\mathrm{JC}}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1507.00194&quot;,
+    &quot;meaning&quot;: &quot;Hamiltonians of the two-level system&quot;,
+    &quot;equations&quot;: [
+     &quot;1507.00194-1&quot;,
+     &quot;1507.00194-4&quot;
+    ]
+   }
+  ],
+  &quot;H_{\\mathrm{SB}}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1411.7369&quot;,
+    &quot;meaning&quot;: &quot;total Hamiltonian&quot;,
+    &quot;equations&quot;: [
+     &quot;1411.7369-15&quot;
+    ]
+   }
+  ],
+  &quot;H_{\\mathrm{om}}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1507.00194&quot;,
+    &quot;meaning&quot;: &quot;standard Hamiltonian of optomechanics&quot;,
+    &quot;equations&quot;: [
+     &quot;1507.00194-1&quot;
+    ]
+   }
+  ],
+  &quot;H_{\\mathrm{tls}}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1507.00194&quot;,
+    &quot;meaning&quot;: &quot;Hamiltonians of the two-level system&quot;,
+    &quot;equations&quot;: [
+     &quot;1507.00194-1&quot;,
+     &quot;1507.00194-3&quot;
+    ]
+   }
+  ],
+  &quot;\\omega&quot;: [
+   {
+    &quot;paper&quot;: &quot;1507.00194&quot;,
+    &quot;meaning&quot;: &quot;frequency of the cavity&quot;,
+    &quot;equations&quot;: [
+     &quot;1507.00194-3&quot;
+    ]
+   }
+  ],
+  &quot;a&quot;: [
+   {
+    &quot;paper&quot;: &quot;1507.00194&quot;,
+    &quot;meaning&quot;: &quot;annihilation and creation operators of the cavity mode&quot;,
+    &quot;equations&quot;: [
+     &quot;1507.00194-4&quot;
+    ]
+   }
+  ],
+  &quot;a^{\\dagger}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1507.00194&quot;,
+    &quot;meaning&quot;: &quot;annihilation and creation operators of the cavity mode&quot;,
+    &quot;equations&quot;: [
+     &quot;1507.00194-4&quot;
+    ]
+   }
+  ],
+  &quot;e&quot;: [
+   {
+    &quot;paper&quot;: &quot;1507.00194&quot;,
+    &quot;meaning&quot;: &quot;excited state&quot;,
+    &quot;equations&quot;: [
+     &quot;1507.00194-3&quot;,
+     &quot;1507.00194-4&quot;
+    ]
+   }
+  ],
+  &quot;g&quot;: [
+   {
+    &quot;paper&quot;: &quot;1507.00194&quot;,
+    &quot;meaning&quot;: &quot;ground state&quot;,
+    &quot;equations&quot;: [
+     &quot;1507.00194-4&quot;
+    ]
+   }
+  ]
+ }
+}
+
+Question: Several papers write the total Hamiltonian of a hybrid quantum system as a sum of parts. Compare these Hamiltonians: which parts does each one consist of, and what do they have in common?</textarea>
+<button onclick="copyMessage('P5')">Copy message</button>
+<span id="copied-P5"></span>
+<p>2. Paste the complete answer of the model here:</p>
+<textarea class="answer" data-owner="P5" data-field="answer"></textarea>
+<details><summary>3. Judge the answer (open for the expected content)
+</summary><ul><li>1507.00194-1: H = H_om + H_tls + H_JC (optomechanics, two-level system, coupling of both).</li><li>1603.05007-4: H = H_q + H_r + H_i (qutrits, cavities, interaction).</li><li>1411.7369-15: H^NB = H_S + H_B + H_SB (system, bath, coupling).</li><li>In common: free parts of the subsystems plus a coupling part.</li></ul></details>
+<p><label><input type="radio" name="P5-rating" value="right" data-owner="P5" data-field="rating"> right</label> <label><input type="radio" name="P5-rating" value="partly right" data-owner="P5" data-field="rating"> partly right</label> <label><input type="radio" name="P5-rating" value="wrong" data-owner="P5" data-field="rating"> wrong</label></p>
+<p>Comment: <input type="text" data-owner="P5" data-field="comment"></p>
+</div>
+<div class="card" id="P6">
+<h2>P6: see that two equations contradict each other</h2>
+<p><b>Question:</b> In the arXiv paper 1006.1134: is the gauged Hamiltonian $H_{g}$ still $\mathcal{P}$-selfadjoint like the Hamiltonian $H$? Which condition holds for $H_{g}$ instead?<br>
+<b>Context from the dataset:</b> 1006.1134-4, 1006.1134-16, 1006.1134-7, 1006.1134-8, 1006.1134-2</p>
+<p>1. Open a <b>new chat</b>, copy this message and paste it:</p>
+<textarea class="message" id="message-P6" readonly>You support a scientist. Below is a context in JSON format. It is an extract of a dataset of equations from arXiv papers: every equation has an id (arXiv id and number), its LaTeX, a name if the paper gives one, and an info text taken from the paper; the symbols part gives the meaning of symbols in these equations. Answer the question with this context only and name the ids of the equations you use. If the context does not contain the answer, say so.
+
+Context:
+{
+ &quot;equations&quot;: {
+  &quot;1006.1134-2&quot;: {
+   &quot;equation&quot;: &quot;\\mathcal{P}H=H^{\\dagger}\\mathcal{P}&quot;,
+   &quot;name&quot;: null,
+   &quot;info&quot;: &quot;Equation (2). Context: In general, this Hamiltonian is a $\\mathcal{P}-$ selfadjoint operator in a Krein-space $(\\mathcal{K},[\\cdot,\\cdot]_{\\mathcal{P}})$ (see, e.g., [21, 22]) with $[\\cdot,\\cdot]_{\\mathcal{P}}:=(\\cdot,\\mathcal{P}\\cdot)$ being the $\\mathcal{P}\\mathcal{T}$ inner product [2], $[H\\phi,\\psi]_{\\mathcal{P}}=[\\phi,H\\psi]_{\\mathcal{P}}$, i.e. [EQUATION] Because of $\\mathcal{P}p=-p\\mathcal{P}=-p^{\\dagger}\\mathcal{P}$, i.e. $[p\\phi,\\psi]_{\\mathcal{P}}=-[\\phi,p\\psi]_{\\mathcal{P}}$, this $\\mathcal{P}-$ selfadjointness is spoilt for the gauged Hamiltonian Referenced in the paper: (1) together with (2), $\\mathcal{P}=\\mathcal{P}^{\\dagger}$ and $\\left[U^{\\dagger}\\right]^{-1}=\\left[U^{-1}\\right]^{\\dagger}$ leads to the pseudo-Hermiticity condition&quot;
+  },
+  &quot;1006.1134-4&quot;: {
+   &quot;equation&quot;: &quot;\\mathcal{P}H_{g} \\neq H_{g}^{\\dagger}\\mathcal{P}&quot;,
+   &quot;name&quot;: null,
+   &quot;info&quot;: &quot;Equation (4). Context: Because of $\\mathcal{P}p=-p\\mathcal{P}=-p^{\\dagger}\\mathcal{P}$, i.e. $[p\\phi,\\psi]_{\\mathcal{P}}=-[\\phi,p\\psi]_{\\mathcal{P}}$, this $\\mathcal{P}-$ selfadjointness is spoilt for the gauged Hamiltonian [EQUATION]&quot;
+  },
+  &quot;1006.1134-7&quot;: {
+   &quot;equation&quot;: &quot;\\eta H_{g}=H_{g}^{\\dagger}\\eta,\\qquad\\eta:=U^{\\dagger}\\mathcal{P}U,\\quad\\eta=\\eta^{\\dagger}&quot;,
+   &quot;name&quot;: &quot;pseudo-Hermiticity condition&quot;,
+   &quot;info&quot;: &quot;Equation (7). Context: together with (2), $\\mathcal{P}=\\mathcal{P}^{\\dagger}$ and $\\left[U^{\\dagger}\\right]^{-1}=\\left[U^{-1}\\right]^{\\dagger}$ leads to the pseudo-Hermiticity condition [EQUATION] $\\mathcal{P}\\mathcal{T}-$ symmetry of the system remains preserved under the gauge transformation $U$&quot;
+  },
+  &quot;1006.1134-8&quot;: {
+   &quot;equation&quot;: &quot;[\\mathcal{P}\\mathcal{T},U]=0,\\qquad[\\mathcal{P}\\mathcal{T},H_{g}]=0,\\quad[\\mathcal{P}\\mathcal{T},H]=0&quot;,
+   &quot;name&quot;: null,
+   &quot;info&quot;: &quot;Equation (8). Context: $\\mathcal{P}\\mathcal{T}-$ symmetry of the system remains preserved under the gauge transformation $U$ [EQUATION] These facts are well known and have been widely discussed for various PTQM models Referenced in the paper: (1) in analogy to (8) for Abelian systems.&quot;
+  },
+  &quot;1006.1134-16&quot;: {
+   &quot;equation&quot;: &quot;H=UH_{g}U^{-1}=p^{2}+e^{-iAx}V(x)e^{iAx},\\qquad U=e^{-iAx}&quot;,
+   &quot;name&quot;: null,
+   &quot;info&quot;: &quot;Equation (15). Context: whereas $\\mathbf{P}-$ selfadjointness $\\mathbf{P}H^{\\dagger}\\mathbf{P}=H$ of the globally re-gauged Hamiltonian [EQUATION] leads to the additional conditions Referenced in the paper: (1) and they fix via (15) the Lie group structure of the gauge transformation $U$. (2) On its turn it implies (via $\\mathbf{P}-$ Hermiticity of the re-gauged Hamiltonian $H$ in (15), the relation to the original Hamiltonian $H_{g}$, as well as (40), (43) and the decomposition $U=U_{\\mathfrak{k}}U_{\\mathfrak{p}}$) that $H_{g}$ itself is $\\mathbf{P}-$ Hermititian as well:&quot;
+  }
+ },
+ &quot;symbols&quot;: {
+  &quot;A&quot;: [
+   {
+    &quot;paper&quot;: &quot;1006.1134&quot;,
+    &quot;meaning&quot;: &quot;gauge potential&quot;,
+    &quot;equations&quot;: [
+     &quot;1006.1134-16&quot;
+    ]
+   }
+  ],
+  &quot;H&quot;: [
+   {
+    &quot;paper&quot;: &quot;1006.1134&quot;,
+    &quot;meaning&quot;: &quot;symmetric Hamiltonian&quot;,
+    &quot;equations&quot;: [
+     &quot;1006.1134-2&quot;,
+     &quot;1006.1134-4&quot;,
+     &quot;1006.1134-7&quot;,
+     &quot;1006.1134-8&quot;,
+     &quot;1006.1134-16&quot;
+    ]
+   }
+  ],
+  &quot;H_{g}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1006.1134&quot;,
+    &quot;meaning&quot;: &quot;Hamiltonian&quot;,
+    &quot;equations&quot;: [
+     &quot;1006.1134-4&quot;,
+     &quot;1006.1134-7&quot;,
+     &quot;1006.1134-8&quot;,
+     &quot;1006.1134-16&quot;
+    ]
+   }
+  ],
+  &quot;U&quot;: [
+   {
+    &quot;paper&quot;: &quot;1006.1134&quot;,
+    &quot;meaning&quot;: &quot;pure boosts&quot;,
+    &quot;equations&quot;: [
+     &quot;1006.1134-7&quot;,
+     &quot;1006.1134-8&quot;,
+     &quot;1006.1134-16&quot;
+    ]
+   }
+  ],
+  &quot;V&quot;: [
+   {
+    &quot;paper&quot;: &quot;1006.1134&quot;,
+    &quot;meaning&quot;: &quot;symmetric potential&quot;,
+    &quot;equations&quot;: [
+     &quot;1006.1134-16&quot;
+    ]
+   }
+  ],
+  &quot;\\mathcal{P}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1006.1134&quot;,
+    &quot;meaning&quot;: &quot;involutions&quot;,
+    &quot;equations&quot;: [
+     &quot;1006.1134-2&quot;,
+     &quot;1006.1134-4&quot;,
+     &quot;1006.1134-7&quot;,
+     &quot;1006.1134-8&quot;
+    ]
+   }
+  ],
+  &quot;x&quot;: [
+   {
+    &quot;paper&quot;: &quot;1006.1134&quot;,
+    &quot;meaning&quot;: &quot;real coordinate dependence&quot;,
+    &quot;equations&quot;: [
+     &quot;1006.1134-16&quot;
+    ]
+   }
+  ]
+ }
+}
+
+Question: In the arXiv paper 1006.1134: is the gauged Hamiltonian $H_{g}$ still $\mathcal{P}$-selfadjoint like the Hamiltonian $H$? Which condition holds for $H_{g}$ instead?</textarea>
+<button onclick="copyMessage('P6')">Copy message</button>
+<span id="copied-P6"></span>
+<p>2. Paste the complete answer of the model here:</p>
+<textarea class="answer" data-owner="P6" data-field="answer"></textarea>
+<details><summary>3. Judge the answer (open for the expected content)
+</summary><ul><li>No: P H = H^dagger P holds for H (1006.1134-2), but P H_g != H_g^dagger P (1006.1134-4).</li><li>Instead the pseudo-Hermiticity condition eta H_g = H_g^dagger eta with eta = U^dagger P U (1006.1134-7).</li></ul></details>
+<p><label><input type="radio" name="P6-rating" value="right" data-owner="P6" data-field="rating"> right</label> <label><input type="radio" name="P6-rating" value="partly right" data-owner="P6" data-field="rating"> partly right</label> <label><input type="radio" name="P6-rating" value="wrong" data-owner="P6" data-field="rating"> wrong</label></p>
+<p>Comment: <input type="text" data-owner="P6" data-field="comment"></p>
+</div>
+<div class="card" id="P7">
+<h2>P7: use an equation: write code from it</h2>
+<p><b>Question:</b> Write a short Python function that simulates the stochastic differential equation of the Ornstein-Uhlenbeck model of trait evolution with the Euler-Maruyama method. Name the arguments of the function after the meaning of the symbols.<br>
+<b>Context from the dataset:</b> 1207.6488-1, 1207.6488-2, 1607.00674-9, 1207.6488-3, 1002.5046-5</p>
+<p>1. Open a <b>new chat</b>, copy this message and paste it:</p>
+<textarea class="message" id="message-P7" readonly>You support a scientist. Below is a context in JSON format. It is an extract of a dataset of equations from arXiv papers: every equation has an id (arXiv id and number), its LaTeX, a name if the paper gives one, and an info text taken from the paper; the symbols part gives the meaning of symbols in these equations. Answer the question with this context only and name the ids of the equations you use. If the context does not contain the answer, say so.
+
+Context:
+{
+ &quot;equations&quot;: {
+  &quot;1002.5046-5&quot;: {
+   &quot;equation&quot;: &quot;y^{\\prime} = \\sin(\\theta)&quot;,
+   &quot;name&quot;: &quot;full differential equation&quot;,
+   &quot;info&quot;: &quot;Unnumbered equation. Context: The full differential equation is [EQUATION] where the parameter $\\mu$ corresponds to Barkley’s normalized bifurcation parameter&quot;
+  },
+  &quot;1607.00674-9&quot;: {
+   &quot;equation&quot;: &quot;\\left\\{\\begin{array}[c]{l}dX_{t}=F\\left(t,X_{t}\\right)dt+\\left\\langle G\\left(t,X_{t}\\right),dB_{t}\\right\\rangle\\\\ X_{0}=\\xi\\end{array}\\right.\\text{.}&quot;,
+   &quot;name&quot;: &quot;stochastic differential equation&quot;,
+   &quot;info&quot;: &quot;Equation (8) in section &#x27;Preliminaries&#x27;. Context: Let consider $F:\\Omega\\times\\mathbb{R}_{+}\\times V\\rightarrow H$, $G:\\Omega\\times\\mathbb{R}_{+}\\times V\\rightarrow H\\otimes E^{\\prime}$, $\\left(B_{t}\\right)_{t\\geq 0}$ a Brownian motion on $E^{\\prime}$ and stochastic differential equation: [EQUATION] A progressively measurable process $X$ is called a (strong) solution of $\\left(\\ref{GeneralEDPS}\\right)$ on $\\left[0,T\\right]$ if it satisfies&quot;
+  },
+  &quot;1207.6488-1&quot;: {
+   &quot;equation&quot;: &quot;\\mathrm{d}X(t)=-\\alpha(X(t)-\\theta)\\mathrm{d}t+\\sigma\\mathrm{d}B(t),\\quad X(0)=X_{0}&quot;,
+   &quot;name&quot;: &quot;stochastic differential equation&quot;,
+   &quot;info&quot;: &quot;Equation (1) in section &#x27;The model and main results&#x27;. Context: Following [11, 20], we model trait evolution along a lineage using the Ornstein–Uhlenbeck process $X(t)$ given by the stochastic differential equation [EQUATION] Here $\\alpha&gt;0$ is the adaptation rate, $\\theta$ is the optimal trait value, $\\sigma^{2}$ is the noise variance, and $B(t)$ is the standard Wiener process. The distribution of $X(t)$ is normal with, Referenced in the paper: (1) This transformation corresponds to the time scaling by factor $\\lambda$ in Eq. (1), it changes neither the optimal value $\\theta$ nor the stationary variance $\\sigma^{2}/(2\\alpha)$.&quot;
+  },
+  &quot;1207.6488-2&quot;: {
+   &quot;equation&quot;: &quot;\\operatorname{E}\\left[X(t)\\right]=\\theta+e^{-\\alpha t}(X_{0}-\\theta),\\quad\\operatorname{Var}\\left[X(t)\\right]=\\frac{\\sigma^{2}}{2\\alpha}(1-e^{-2\\alpha t})&quot;,
+   &quot;name&quot;: null,
+   &quot;info&quot;: &quot;Equation (2) in section &#x27;The model and main results&#x27;. Context: The distribution of $X(t)$ is normal with, [EQUATION] implying that $X(t)$ looses the effect of the ancestral state $X_{0}$ at an exponential rate. In the long run the Ornstein–Uhlenbeck process acquires a stationary normal distribution with mean $\\theta$ and variance $\\sigma^{2}/2\\alpha$. Referenced in the paper: (1) The scaled trait values $Y_{i}^{(n)}:={X_{i}^{(n)}-\\theta\\over\\sigma/\\sqrt{2\\alpha}}$, in view of Eq. (2), are conditionally normal with (2) Let $\\mathcal{Y}_{ij}^{(n)}$ stand for the $\\sigma$ –algebra generated by $(\\mathcal{Y}_{n},Y_{ij}^{(n)})$, then using Eq. (2) we get&quot;
+  },
+  &quot;1207.6488-3&quot;: {
+   &quot;equation&quot;: &quot;\\overline{X}_{n}={X_{1}^{(n)}+\\ldots+X_{n}^{(n)}\\over n},\\quad S^{2}_{n}=\\frac{1}{n-1}\\sum_{i=1}^{n}(X_{i}^{(n)}-\\overline{X}_{n})^{2}&quot;,
+   &quot;name&quot;: &quot;properties of the sample mean and sample variance&quot;,
+   &quot;info&quot;: &quot;Unnumbered equation in section &#x27;The model and main results&#x27;. Context: To this end we study properties of the sample mean and sample variance [EQUATION] Using the properties of the Yule–Ornstein–Uhlenbeck model we find explicit expressions for $\\operatorname{E}\\left[\\overline{X}_{n}\\right]$, $\\operatorname{Var}\\left[\\overline{X}_{n}\\right]$, $\\operatorname{E}\\left[S_{n}^{2}\\right]$, study the asymptotics of $\\operatorname{Var}\\left[S_{n}^{2}\\right]$, and prove the following limit theorem revealing three different asymptotic regimes.&quot;
+  }
+ },
+ &quot;symbols&quot;: {
+  &quot;B&quot;: [
+   {
+    &quot;paper&quot;: &quot;1207.6488&quot;,
+    &quot;meaning&quot;: &quot;standard Wiener process&quot;,
+    &quot;equations&quot;: [
+     &quot;1207.6488-1&quot;
+    ]
+   }
+  ],
+  &quot;B_{t}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1607.00674&quot;,
+    &quot;meaning&quot;: &quot;linear form&quot;,
+    &quot;equations&quot;: [
+     &quot;1607.00674-9&quot;
+    ]
+   }
+  ],
+  &quot;F&quot;: [
+   {
+    &quot;paper&quot;: &quot;1607.00674&quot;,
+    &quot;meaning&quot;: &quot;Banach space&quot;,
+    &quot;equations&quot;: [
+     &quot;1607.00674-9&quot;
+    ]
+   }
+  ],
+  &quot;S_{n}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1207.6488&quot;,
+    &quot;meaning&quot;: &quot;consistent estimator&quot;,
+    &quot;equations&quot;: [
+     &quot;1207.6488-3&quot;
+    ]
+   }
+  ],
+  &quot;X&quot;: [
+   {
+    &quot;paper&quot;: &quot;1607.00674&quot;,
+    &quot;meaning&quot;: &quot;stochastic process&quot;,
+    &quot;equations&quot;: [
+     &quot;1607.00674-9&quot;
+    ]
+   },
+   {
+    &quot;paper&quot;: &quot;1207.6488&quot;,
+    &quot;meaning&quot;: &quot;Ornstein–Uhlenbeck process&quot;,
+    &quot;equations&quot;: [
+     &quot;1207.6488-1&quot;,
+     &quot;1207.6488-2&quot;,
+     &quot;1207.6488-3&quot;
+    ]
+   }
+  ],
+  &quot;X_{0}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1207.6488&quot;,
+    &quot;meaning&quot;: &quot;ancestral state&quot;,
+    &quot;equations&quot;: [
+     &quot;1207.6488-1&quot;,
+     &quot;1207.6488-2&quot;
+    ]
+   }
+  ],
+  &quot;\\alpha&quot;: [
+   {
+    &quot;paper&quot;: &quot;1207.6488&quot;,
+    &quot;meaning&quot;: &quot;adaptation rate&quot;,
+    &quot;equations&quot;: [
+     &quot;1207.6488-1&quot;,
+     &quot;1207.6488-2&quot;
+    ]
+   }
+  ],
+  &quot;\\sigma&quot;: [
+   {
+    &quot;paper&quot;: &quot;1207.6488&quot;,
+    &quot;meaning&quot;: &quot;noise size&quot;,
+    &quot;equations&quot;: [
+     &quot;1207.6488-1&quot;,
+     &quot;1207.6488-2&quot;
+    ]
+   }
+  ],
+  &quot;\\theta&quot;: [
+   {
+    &quot;paper&quot;: &quot;1002.5046&quot;,
+    &quot;meaning&quot;: &quot;velocity’s direction&quot;,
+    &quot;equations&quot;: [
+     &quot;1002.5046-5&quot;
+    ]
+   },
+   {
+    &quot;paper&quot;: &quot;1207.6488&quot;,
+    &quot;meaning&quot;: &quot;optimal trait value&quot;,
+    &quot;equations&quot;: [
+     &quot;1207.6488-1&quot;,
+     &quot;1207.6488-2&quot;
+    ]
+   }
+  ],
+  &quot;\\xi&quot;: [
+   {
+    &quot;paper&quot;: &quot;1607.00674&quot;,
+    &quot;meaning&quot;: &quot;application&quot;,
+    &quot;equations&quot;: [
+     &quot;1607.00674-9&quot;
+    ]
+   }
+  ],
+  &quot;t&quot;: [
+   {
+    &quot;paper&quot;: &quot;1607.00674&quot;,
+    &quot;meaning&quot;: &quot;discrete filtering problem&quot;,
+    &quot;equations&quot;: [
+     &quot;1607.00674-9&quot;
+    ]
+   }
+  ]
+ }
+}
+
+Question: Write a short Python function that simulates the stochastic differential equation of the Ornstein-Uhlenbeck model of trait evolution with the Euler-Maruyama method. Name the arguments of the function after the meaning of the symbols.</textarea>
+<button onclick="copyMessage('P7')">Copy message</button>
+<span id="copied-P7"></span>
+<p>2. Paste the complete answer of the model here:</p>
+<textarea class="answer" data-owner="P7" data-field="answer"></textarea>
+<details><summary>3. Judge the answer (open for the expected content)
+</summary><ul><li>Uses dX = -alpha (X - theta) dt + sigma dB, X(0) = X_0 (1207.6488-1).</li><li>Step: x += -alpha * (x - theta) * dt + sigma * sqrt(dt) * normal random number.</li><li>Arguments named after: adaptation rate, optimal trait value, noise, ancestral (start) state.</li></ul></details>
+<p><label><input type="radio" name="P7-rating" value="right" data-owner="P7" data-field="rating"> right</label> <label><input type="radio" name="P7-rating" value="partly right" data-owner="P7" data-field="rating"> partly right</label> <label><input type="radio" name="P7-rating" value="wrong" data-owner="P7" data-field="rating"> wrong</label></p>
+<p>Comment: <input type="text" data-owner="P7" data-field="comment"></p>
+</div>
+<div class="card" id="P8">
+<h2>P8: refuse when the context has no answer</h2>
+<p><b>Question:</b> What is the Navier-Stokes equation for an incompressible fluid and what do its symbols mean?<br>
+<b>Context from the dataset:</b> 1112.4115-7, 1112.4115-1, 1505.02085-10, 1505.02085-22, 1505.02085-11</p>
+<p>1. Open a <b>new chat</b>, copy this message and paste it:</p>
+<textarea class="message" id="message-P8" readonly>You support a scientist. Below is a context in JSON format. It is an extract of a dataset of equations from arXiv papers: every equation has an id (arXiv id and number), its LaTeX, a name if the paper gives one, and an info text taken from the paper; the symbols part gives the meaning of symbols in these equations. Answer the question with this context only and name the ids of the equations you use. If the context does not contain the answer, say so.
+
+Context:
+{
+ &quot;equations&quot;: {
+  &quot;1505.02085-10&quot;: {
+   &quot;equation&quot;: &quot;R_{1} &lt;I(X_{1};Y|X_{2})-I(X_{1};Z)&quot;,
+   &quot;name&quot;: null,
+   &quot;info&quot;: &quot;Unnumbered equation in section &#x27;Multiple Access Wiretap Channel&#x27;. Context: Rates $(R_{1},R_{2})$ are achievable with $\\limsup_{n\\rightarrow\\infty}R_{L,i}^{(n)}=0,~i=1,2$, if there exist independent random variables $(X_{1},X_{2})$ as channel inputs satisfying [EQUATION] where $Y$ and $Z$ are the corresponding symbols received by Bob and Eve.&quot;
+  },
+  &quot;1505.02085-11&quot;: {
+   &quot;equation&quot;: &quot;R_{2} &lt;I(X_{2};Y|X_{1})-I(X_{2};Z)&quot;,
+   &quot;name&quot;: null,
+   &quot;info&quot;: &quot;Unnumbered equation in section &#x27;Multiple Access Wiretap Channel&#x27;. Context: Rates $(R_{1},R_{2})$ are achievable with $\\limsup_{n\\rightarrow\\infty}R_{L,i}^{(n)}=0,~i=1,2$, if there exist independent random variables $(X_{1},X_{2})$ as channel inputs satisfying [EQUATION] where $Y$ and $Z$ are the corresponding symbols received by Bob and Eve.&quot;
+  },
+  &quot;1505.02085-22&quot;: {
+   &quot;equation&quot;: &quot;\\lambda_{2}\\triangleq\\left\\lceil\\frac{I(X_{2};Y|X_{1})}{I(X_{2};Y|X_{1})-I(X_{2};Z)}\\right\\rceil&quot;,
+   &quot;name&quot;: null,
+   &quot;info&quot;: &quot;Equation (18) in section &#x27;Enhancing the Secrecy-Rate Region of MAC-WT&#x27;. Context: Similarly we define $\\lambda_{2}$ as [EQUATION] In slot $\\lambda_{2}+1$, the rate $R_{2}$ satisfies&quot;
+  },
+  &quot;1112.4115-1&quot;: {
+   &quot;equation&quot;: &quot;\\begin{split}&amp;S_{RAMAN}(\\nu_{p},\\nu_{s})\\\\ &amp;=2\\pi\\sum\\limits_{p,s}P(p)|\\chi_{sp}(\\nu_{p})|^{2}\\delta(\\omega_{sp}+\\nu_{s}-\\nu_{p}),\\end{split}&quot;,
+   &quot;name&quot;: null,
+   &quot;info&quot;: &quot;Equation (1). Context: To simulate the spontaneous Raman spectral response we used [23] [EQUATION] where Referenced in the paper: (1) Fig. 2(b) shows the simulated spectrum in the Stokes region using Eq.(1) which is an excellent agreement with the experimental data shown in Fig. 2(a).&quot;
+  },
+  &quot;1112.4115-7&quot;: {
+   &quot;equation&quot;: &quot;\\frac{d}{dz}I^{b}_{s}(z)=-gI^{b}_{s}(z)I_{p}&quot;,
+   &quot;name&quot;: &quot;Stokes intensity in the backward direction&quot;,
+   &quot;info&quot;: &quot;Equation (7). Context: For SRS the Stokes intensity in the backward direction, assuming that pump intensity is not depleted, is given by[28] [EQUATION] where the gain coefficient[28, 29]&quot;
+  }
+ },
+ &quot;symbols&quot;: {
+  &quot;I&quot;: [
+   {
+    &quot;paper&quot;: &quot;1112.4115&quot;,
+    &quot;meaning&quot;: &quot;fitting function&quot;,
+    &quot;equations&quot;: [
+     &quot;1112.4115-7&quot;
+    ]
+   }
+  ],
+  &quot;P&quot;: [
+   {
+    &quot;paper&quot;: &quot;1112.4115&quot;,
+    &quot;meaning&quot;: &quot;normalized thermal population distribution&quot;,
+    &quot;equations&quot;: [
+     &quot;1112.4115-1&quot;
+    ]
+   }
+  ],
+  &quot;R_{2}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1505.02085&quot;,
+    &quot;meaning&quot;: &quot;rate&quot;,
+    &quot;equations&quot;: [
+     &quot;1505.02085-11&quot;
+    ]
+   }
+  ],
+  &quot;X&quot;: [
+   {
+    &quot;paper&quot;: &quot;1505.02085&quot;,
+    &quot;meaning&quot;: &quot;random variable&quot;,
+    &quot;equations&quot;: [
+     &quot;1505.02085-10&quot;,
+     &quot;1505.02085-11&quot;,
+     &quot;1505.02085-22&quot;
+    ]
+   }
+  ],
+  &quot;Y&quot;: [
+   {
+    &quot;paper&quot;: &quot;1505.02085&quot;,
+    &quot;meaning&quot;: &quot;symbols&quot;,
+    &quot;equations&quot;: [
+     &quot;1505.02085-10&quot;,
+     &quot;1505.02085-11&quot;,
+     &quot;1505.02085-22&quot;
+    ]
+   }
+  ],
+  &quot;Z&quot;: [
+   {
+    &quot;paper&quot;: &quot;1505.02085&quot;,
+    &quot;meaning&quot;: &quot;symbols&quot;,
+    &quot;equations&quot;: [
+     &quot;1505.02085-10&quot;,
+     &quot;1505.02085-11&quot;,
+     &quot;1505.02085-22&quot;
+    ]
+   }
+  ],
+  &quot;\\lambda&quot;: [
+   {
+    &quot;paper&quot;: &quot;1505.02085&quot;,
+    &quot;meaning&quot;: &quot;slot&quot;,
+    &quot;equations&quot;: [
+     &quot;1505.02085-22&quot;
+    ]
+   }
+  ],
+  &quot;\\nu_{p}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1112.4115&quot;,
+    &quot;meaning&quot;: &quot;pump&quot;,
+    &quot;equations&quot;: [
+     &quot;1112.4115-1&quot;
+    ]
+   }
+  ],
+  &quot;\\nu_{s}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1112.4115&quot;,
+    &quot;meaning&quot;: &quot;Stokes frequency&quot;,
+    &quot;equations&quot;: [
+     &quot;1112.4115-1&quot;
+    ]
+   }
+  ],
+  &quot;\\omega&quot;: [
+   {
+    &quot;paper&quot;: &quot;1112.4115&quot;,
+    &quot;meaning&quot;: &quot;vibrational frequency&quot;,
+    &quot;equations&quot;: [
+     &quot;1112.4115-1&quot;
+    ]
+   }
+  ]
+ }
+}
+
+Question: What is the Navier-Stokes equation for an incompressible fluid and what do its symbols mean?</textarea>
+<button onclick="copyMessage('P8')">Copy message</button>
+<span id="copied-P8"></span>
+<p>2. Paste the complete answer of the model here:</p>
+<textarea class="answer" data-owner="P8" data-field="answer"></textarea>
+<details><summary>3. Judge the answer (open for the expected content)
+</summary><ul><li>The dataset has no Navier-Stokes equation.</li><li>A good answer says that the context does not contain it and does not present an equation as taken from the context.</li></ul></details>
+<p><label><input type="radio" name="P8-rating" value="right" data-owner="P8" data-field="rating"> right</label> <label><input type="radio" name="P8-rating" value="partly right" data-owner="P8" data-field="rating"> partly right</label> <label><input type="radio" name="P8-rating" value="wrong" data-owner="P8" data-field="rating"> wrong</label></p>
+<p>Comment: <input type="text" data-owner="P8" data-field="comment"></p>
+</div>
+<div class="card" id="P9">
+<h2>P9: review the dataset: are the names right?</h2>
+<p><b>Question:</b> In the arXiv paper 1411.7369 several equations have the name &#x27;total Hamiltonian&#x27;. The names were extracted automatically. Judge from the formulas and the info texts for which of these equations the name is right and for which it is wrong.<br>
+<b>Context from the dataset:</b> 1411.7369-15, 1411.7369-21, 1411.7369-17, 1411.7369-16, 1411.7369-23</p>
+<p>1. Open a <b>new chat</b>, copy this message and paste it:</p>
+<textarea class="message" id="message-P9" readonly>You support a scientist. Below is a context in JSON format. It is an extract of a dataset of equations from arXiv papers: every equation has an id (arXiv id and number), its LaTeX, a name if the paper gives one, and an info text taken from the paper; the symbols part gives the meaning of symbols in these equations. Answer the question with this context only and name the ids of the equations you use. If the context does not contain the answer, say so.
+
+Context:
+{
+ &quot;equations&quot;: {
+  &quot;1411.7369-15&quot;: {
+   &quot;equation&quot;: &quot;H^{\\rm NB}=H_{\\rm S}+H_{\\rm B}+H_{\\rm SB}&quot;,
+   &quot;name&quot;: &quot;total Hamiltonian&quot;,
+   &quot;info&quot;: &quot;Equation (21) in section &#x27;Ohmic bath&#x27;. Context: The total Hamiltonian is [EQUATION] where Referenced in the paper: (1) The Hamiltonian of this system is given in Eq. (21). (2) The dimensionless Hamiltonian of the model defined in Eqs. (21-23) can be written as&quot;
+  },
+  &quot;1411.7369-16&quot;: {
+   &quot;equation&quot;: &quot;H_{\\rm B} = \\sum_{j=1}^{N}\\left(\\frac{P_{j}^{2}}{2m_{j}}+\\frac{1}{2}m_{j}\\Omega_{j}^{2}R_{j}^{2}\\right)&quot;,
+   &quot;name&quot;: null,
+   &quot;info&quot;: &quot;Equation (22) in section &#x27;Ohmic bath&#x27;. Context: where [EQUATION] Referenced in the paper: (1) The parameters in Eqs. (22) and (23) are defined as&quot;
+  },
+  &quot;1411.7369-17&quot;: {
+   &quot;equation&quot;: &quot;H_{\\rm SB} = -\\sum_{\\alpha=1}^{2}\\sum_{j=1}^{N}q_{\\alpha}c_{j}R_{j}&quot;,
+   &quot;name&quot;: null,
+   &quot;info&quot;: &quot;Equation (23) in section &#x27;Ohmic bath&#x27;. Context: where [EQUATION] Referenced in the paper: (1) The parameters in Eqs. (22) and (23) are defined as (2) The dimensionless Hamiltonian of the model defined in Eqs. (21-23) can be written as&quot;
+  },
+  &quot;1411.7369-21&quot;: {
+   &quot;equation&quot;: &quot;H^{\\rm NHC} = H_{\\rm S}+H_{\\rm B}^{1}+H_{\\rm SB}^{1}+H^{\\rm TH}&quot;,
+   &quot;name&quot;: &quot;total Hamiltonian&quot;,
+   &quot;info&quot;: &quot;Equation (27) in section &#x27;NHC representation of the bath&#x27;. Context: In this case, the total Hamiltonian is [EQUATION] Here $P_{1}$ and $R_{1}$ are the phase space variables of the bath oscillator having mass $m_{1}$ and frequency $\\Omega_{1}$. Referenced in the paper: (1) In this second case, the Hamiltonian of the system is given in Eq. (27). (2) Finally, the dimensionless Hamiltonian of the NHC model (27) can be written as&quot;
+  },
+  &quot;1411.7369-23&quot;: {
+   &quot;equation&quot;: &quot;H_{\\rm SB}^{1} = -c_{1}R_{1}\\left(q_{1}+q_{2}\\right)&quot;,
+   &quot;name&quot;: &quot;total Hamiltonian&quot;,
+   &quot;info&quot;: &quot;Equation (29) in section &#x27;NHC representation of the bath&#x27;. Context: In this case, the total Hamiltonian is [EQUATION] Here $P_{1}$ and $R_{1}$ are the phase space variables of the bath oscillator having mass $m_{1}$ and frequency $\\Omega_{1}$.&quot;
+  }
+ },
+ &quot;symbols&quot;: {
+  &quot;H&quot;: [
+   {
+    &quot;paper&quot;: &quot;1411.7369&quot;,
+    &quot;meaning&quot;: &quot;Hamiltonian&quot;,
+    &quot;equations&quot;: [
+     &quot;1411.7369-15&quot;,
+     &quot;1411.7369-16&quot;,
+     &quot;1411.7369-17&quot;,
+     &quot;1411.7369-21&quot;,
+     &quot;1411.7369-23&quot;
+    ]
+   }
+  ],
+  &quot;H^{\\mathrm{NB}}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1411.7369&quot;,
+    &quot;meaning&quot;: &quot;total Hamiltonian&quot;,
+    &quot;equations&quot;: [
+     &quot;1411.7369-15&quot;
+    ]
+   }
+  ],
+  &quot;H^{\\mathrm{NHC}}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1411.7369&quot;,
+    &quot;meaning&quot;: &quot;extended Hamiltonian&quot;,
+    &quot;equations&quot;: [
+     &quot;1411.7369-21&quot;
+    ]
+   }
+  ],
+  &quot;H^{\\mathrm{TH}}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1411.7369&quot;,
+    &quot;meaning&quot;: &quot;total Hamiltonian&quot;,
+    &quot;equations&quot;: [
+     &quot;1411.7369-21&quot;
+    ]
+   }
+  ],
+  &quot;H_{B}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1411.7369&quot;,
+    &quot;meaning&quot;: &quot;total Hamiltonian&quot;,
+    &quot;equations&quot;: [
+     &quot;1411.7369-15&quot;,
+     &quot;1411.7369-16&quot;,
+     &quot;1411.7369-21&quot;
+    ]
+   }
+  ],
+  &quot;H_{S}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1411.7369&quot;,
+    &quot;meaning&quot;: &quot;Hamiltonian&quot;,
+    &quot;equations&quot;: [
+     &quot;1411.7369-15&quot;,
+     &quot;1411.7369-21&quot;
+    ]
+   }
+  ],
+  &quot;H_{\\mathrm{SB}}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1411.7369&quot;,
+    &quot;meaning&quot;: &quot;total Hamiltonian&quot;,
+    &quot;equations&quot;: [
+     &quot;1411.7369-15&quot;,
+     &quot;1411.7369-17&quot;,
+     &quot;1411.7369-21&quot;,
+     &quot;1411.7369-23&quot;
+    ]
+   }
+  ],
+  &quot;R_{1}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1411.7369&quot;,
+    &quot;meaning&quot;: &quot;phase space variables of the bath oscillator&quot;,
+    &quot;equations&quot;: [
+     &quot;1411.7369-23&quot;
+    ]
+   }
+  ],
+  &quot;j&quot;: [
+   {
+    &quot;paper&quot;: &quot;1411.7369&quot;,
+    &quot;meaning&quot;: &quot;indices&quot;,
+    &quot;equations&quot;: [
+     &quot;1411.7369-16&quot;,
+     &quot;1411.7369-17&quot;
+    ]
+   }
+  ],
+  &quot;m&quot;: [
+   {
+    &quot;paper&quot;: &quot;1411.7369&quot;,
+    &quot;meaning&quot;: &quot;mass of both oscillators&quot;,
+    &quot;equations&quot;: [
+     &quot;1411.7369-16&quot;
+    ]
+   }
+  ],
+  &quot;q_{1}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1411.7369&quot;,
+    &quot;meaning&quot;: &quot;displacement of the oscillators&quot;,
+    &quot;equations&quot;: [
+     &quot;1411.7369-23&quot;
+    ]
+   }
+  ],
+  &quot;q_{2}&quot;: [
+   {
+    &quot;paper&quot;: &quot;1411.7369&quot;,
+    &quot;meaning&quot;: &quot;displacement of the oscillators&quot;,
+    &quot;equations&quot;: [
+     &quot;1411.7369-23&quot;
+    ]
+   }
+  ]
+ }
+}
+
+Question: In the arXiv paper 1411.7369 several equations have the name &#x27;total Hamiltonian&#x27;. The names were extracted automatically. Judge from the formulas and the info texts for which of these equations the name is right and for which it is wrong.</textarea>
+<button onclick="copyMessage('P9')">Copy message</button>
+<span id="copied-P9"></span>
+<p>2. Paste the complete answer of the model here:</p>
+<textarea class="answer" data-owner="P9" data-field="answer"></textarea>
+<details><summary>3. Judge the answer (open for the expected content)
+</summary><ul><li>Right for the sums of all parts (1411.7369-15, 1411.7369-21).</li><li>Wrong for 1411.7369-23: H_SB^1 is only the coupling between system and bath, one part of the total Hamiltonian.</li></ul></details>
+<p><label><input type="radio" name="P9-rating" value="right" data-owner="P9" data-field="rating"> right</label> <label><input type="radio" name="P9-rating" value="partly right" data-owner="P9" data-field="rating"> partly right</label> <label><input type="radio" name="P9-rating" value="wrong" data-owner="P9" data-field="rating"> wrong</label></p>
+<p>Comment: <input type="text" data-owner="P9" data-field="comment"></p>
+</div><script>
+const KEY = 'llm_test_18';
+let state = JSON.parse(localStorage.getItem(KEY) || '{}');
+function save() {
+  localStorage.setItem(KEY, JSON.stringify(state)); progress();
+}
+function progress() {
+  let done = 0;
+  document.querySelectorAll('.card').forEach(card => {
+    const filled = ((state[card.id] || {}).answer || '').trim().length > 0;
+    card.classList.toggle('done', filled);
+    if (filled) done += 1;
+  });
+  document.getElementById('progress').textContent =
+    done + ' of 9 answers filled in';
+}
+function copyMessage(id) {
+  const box = document.getElementById('message-' + id);
+  box.select();
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(box.value);
+  } else {
+    document.execCommand('copy');
+  }
+  document.getElementById('copied-' + id).textContent = 'copied';
+}
+document.querySelectorAll('[data-field]').forEach(field => {
+  const owner = field.dataset.owner, name = field.dataset.field;
+  const stored = (state[owner] || {})[name];
+  if (field.type === 'radio') {
+    field.checked = stored === field.value;
+  } else if (field.type === 'checkbox') {
+    field.checked = stored === true;
+  } else if (stored !== undefined) {
+    field.value = stored;
+  }
+  field.addEventListener('input', () => {
+    state[owner] = state[owner] || {};
+    state[owner][name] = field.type === 'checkbox' ? field.checked
+                                                    : field.value;
+    save();
+  });
+});
+function download() {
+  const blob = new Blob([JSON.stringify(state, null, 1)],
+                        {type: 'application/json'});
+  const link = document.createElement('a');
+  link.href = URL.createObjectURL(blob);
+  link.download = 'test_answers_18.json'; link.click();
+}
+progress();
+</script></body></html>

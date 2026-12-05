@@ -1,0 +1,86 @@
+robots.txt read, delay between requests: 15 s
+[ 1/50] 1408.6981: html, display equations = 82
+[ 2/50] 1203.6671: html, display equations = 10
+[ 3/50] 1308.4213: html, display equations = 11
+[ 4/50] 1309.3626: failed, display equations = None
+      replaced by 1210.1493 (not obtainable (HTML 404, PDF 404), e.g. withdrawn)
+[ 4/50] 1210.1493: pdf, display equations = None
+      replaced by 1409.1785 (rule R1: no arXiv HTML version (HTML 404))
+[ 4/50] 1409.1785: html, display equations = 10
+[ 5/50] 1605.02688: html, display equations = 1
+[ 6/50] 1409.5628: pdf, display equations = None
+      replaced by 1010.2367 (rule R1: no arXiv HTML version (HTML 404))
+[ 6/50] 1010.2367: html, display equations = 23
+[ 7/50] 1505.03567: html, display equations = 38
+[ 8/50] 1605.06225: html, display equations = 24
+[ 9/50] 1002.5046: html, display equations = 4
+[10/50] 1607.00674: html, display equations = 147
+[11/50] 1506.02268: pdf, display equations = None
+      replaced by 1606.03459 (rule R1: no arXiv HTML version (HTML 404))
+[11/50] 1606.03459: html, display equations = 50
+[12/50] 1001.4194: html, display equations = 4
+[13/50] 1304.6226: html, display equations = 26
+[14/50] 1305.1130: html, display equations = 18
+[15/50] 1203.1873: html, display equations = 50
+[16/50] 1206.3830: html, display equations = 7
+[17/50] 1108.2647: html, display equations = 15
+[18/50] 1112.0649: html, display equations = 9
+[19/50] 1301.3083: html, display equations = 2
+[20/50] 1511.05133: html, display equations = 69
+[21/50] 1305.5236: html, display equations = 0
+      replaced by 1210.5747 (no display equations in arXiv HTML)
+[21/50] 1210.5747: html, display equations = 92
+[22/50] 1506.06913: pdf, display equations = None
+      replaced by 1507.00194 (rule R1: no arXiv HTML version (HTML 404))
+[22/50] 1507.00194: html, display equations = 23
+[23/50] 1306.0967: html, display equations = 46
+[24/50] 1305.1853: pdf, display equations = None
+      replaced by 1206.1495 (rule R1: no arXiv HTML version (HTML 404))
+[24/50] 1206.1495: html, display equations = 30
+[25/50] 0910.2741: pdf, display equations = None
+      replaced by 1203.6349 (rule R1: no arXiv HTML version (HTML 404))
+[25/50] 1203.6349: html, display equations = 12
+[26/50] 1309.4655: html, display equations = 82
+[27/50] 1603.05007: html, display equations = 19
+[28/50] 1212.0319: html, display equations = 18
+[29/50] 1503.02417: html, display equations = 10
+[30/50] 1004.0774: pdf, display equations = None
+      replaced by 1007.0858 (rule R1: no arXiv HTML version (HTML 404))
+[30/50] 1007.0858: no_html, display equations = None
+      replaced by 1005.1830 (rule R1: no arXiv HTML version (HTML 404))
+[30/50] 1005.1830: no_html, display equations = None
+      replaced by 1505.02085 (rule R1: no arXiv HTML version (HTML 404))
+[30/50] 1505.02085: html, display equations = 69
+[31/50] 1306.6431: html, display equations = 4
+[32/50] 1002.0065: html, display equations = 0
+      replaced by 1207.6488 (no display equations in arXiv HTML)
+[32/50] 1207.6488: html, display equations = 100
+[33/50] 1112.1510: pdf, display equations = None
+      replaced by 1412.3121 (rule R1: no arXiv HTML version (HTML 404))
+[33/50] 1412.3121: html, display equations = 1
+[34/50] 1202.5111: html, display equations = 57
+[35/50] 1205.0590: html, display equations = 15
+[36/50] 1105.2933: pdf, display equations = None
+      replaced by 1507.06528 (rule R1: no arXiv HTML version (HTML 404))
+[36/50] 1507.06528: html, display equations = 19
+[37/50] 1602.06271: html, display equations = 33
+[38/50] 1204.6375: html, display equations = 127
+[39/50] 1504.00906: html, display equations = 21
+[40/50] 1203.3510: pdf, display equations = None
+      replaced by 1411.7369 (rule R1: no arXiv HTML version (HTML 404))
+[40/50] 1411.7369: html, display equations = 43
+[41/50] 1006.1134: html, display equations = 51
+[42/50] 1309.6507: html, display equations = 53
+[43/50] 1607.04780: html, display equations = 7
+[44/50] 1304.6476: html, display equations = 17
+[45/50] 1309.0238: html, display equations = 0
+      replaced by 1302.6323 (no display equations in arXiv HTML)
+[45/50] 1302.6323: html, display equations = 0
+      replaced by 1410.1373 (no display equations in arXiv HTML)
+[45/50] 1410.1373: html, display equations = 13
+[46/50] 1210.7801: html, display equations = 40
+[47/50] 1112.4115: html, display equations = 8
+[48/50] 1407.6340: html, display equations = 58
+[49/50] 1601.06999: html, display equations = 8
+[50/50] 1502.01759: html, display equations = 19
+Done. HTTP requests sent: 13

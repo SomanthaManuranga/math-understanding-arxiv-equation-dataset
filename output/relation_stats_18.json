@@ -1,0 +1,98 @@
+{
+  "equations": 930,
+  "pairs": 431985,
+  "mean_metric": 0.0172,
+  "median_metric": 0.008,
+  "mean_metric_same_paper": 0.1739,
+  "mean_metric_different_papers": 0.0136,
+  "opposite_pairs": 18,
+  "bands": {
+    "opposite": {
+      "from": -1.0,
+      "to": 0.0,
+      "all_pairs": 18,
+      "all_pairs_same_paper": 17,
+      "selected": 10
+    },
+    "no relation": {
+      "from": 0.0,
+      "to": 0.05,
+      "all_pairs": 405666,
+      "all_pairs_same_paper": 2769,
+      "selected": 14
+    },
+    "weak": {
+      "from": 0.05,
+      "to": 0.15,
+      "all_pairs": 21595,
+      "all_pairs_same_paper": 2850,
+      "selected": 19
+    },
+    "moderate": {
+      "from": 0.15,
+      "to": 0.3,
+      "all_pairs": 2882,
+      "all_pairs_same_paper": 2358,
+      "selected": 19
+    },
+    "strong": {
+      "from": 0.3,
+      "to": 0.5,
+      "all_pairs": 1188,
+      "all_pairs_same_paper": 1164,
+      "selected": 19
+    },
+    "very strong": {
+      "from": 0.5,
+      "to": 1.0,
+      "all_pairs": 636,
+      "all_pairs_same_paper": 636,
+      "selected": 19
+    }
+  },
+  "components": {
+    "formula": {
+      "weight": 0.4,
+      "equations_with_features": 930,
+      "pairs_available": 431985,
+      "chance_level": 0.0307,
+      "mean_score": 0.0159,
+      "mean_score_same_paper": 0.1354
+    },
+    "text": {
+      "weight": 0.25,
+      "equations_with_features": 851,
+      "pairs_available": 361675,
+      "chance_level": 0.0,
+      "mean_score": 0.0205,
+      "mean_score_same_paper": 0.1408
+    },
+    "symbols": {
+      "weight": 0.2,
+      "equations_with_features": 868,
+      "pairs_available": 376278,
+      "chance_level": 0.0,
+      "mean_score": 0.0176,
+      "mean_score_same_paper": 0.309
+    },
+    "name": {
+      "weight": 0.15,
+      "equations_with_features": 375,
+      "pairs_available": 70125,
+      "chance_level": 0.0,
+      "mean_score": 0.0136,
+      "mean_score_same_paper": 0.1217
+    }
+  },
+  "component_correlations": {
+    "formula/text": 0.423,
+    "formula/symbols": 0.592,
+    "formula/name": 0.332,
+    "text/symbols": 0.422,
+    "text/name": 0.481,
+    "symbols/name": 0.331
+  },
+  "selected_pairs": 100,
+  "selected_equations": 168,
+  "selected_papers": 38
+}

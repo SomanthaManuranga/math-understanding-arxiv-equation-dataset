@@ -1,0 +1,2701 @@
+{
+  "1408.6981-2REL1603.05007-2": {
+    "metric": 0.305,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.488 (random pair 0.031) -> 0.472; strongest shared: \\rangle|n||, \\rangle[nn]N, ||n|N"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.039 (random pair 0.000) -> 0.039; strongest shared: state"
+      ],
+      "symbol_similarity": [
+        "not used: one equation has no symbol with a meaning"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.472 + 0.25*0.039) / 0.65 = 0.305 (order: formula, text)"
+      ],
+      "select_pairs": [
+        "stratum 'strong' (metric 0.3 to 0.5), different papers: holds 24 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1408.6981-7REL1408.6981-10": {
+    "metric": -0.433,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.296 (random pair 0.031) -> 0.274; strongest shared: T[n]\\langle, \\langle[nn],, ,[nn]\\rangle"
+      ],
+      "text_similarity": [
+        "not used: one equation has fewer than 3 content words of context"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.326 (random pair 0.000) -> 0.326; strongest shared: word hermitian, word problem, word operator"
+      ],
+      "name_similarity": [
+        "'Primal problem' / 'Dual problem': cosine 0.450 (random pair 0.000) -> 0.450"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "name_opposition": [
+        "opposite names: antonyms primal/dual, other words agree to 1.00"
+      ],
+      "relation_metric": [
+        "-(0.40*0.274 + 0.20*0.326 + 0.15*1.000) / 0.75 = -0.433 (order: formula, symbols, name)"
+      ],
+      "select_pairs": [
+        "stratum 'opposite' (metric -1 to 0), same paper: holds 17 of 431985 pairs; strongest opposite pairs taken first"
+      ]
+    }
+  },
+  "1408.6981-7REL1408.6981-21": {
+    "metric": -0.236,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.029 (random pair 0.031) -> 0.000; strongest shared: T[nn]V, ,, ,[n]V"
+      ],
+      "text_similarity": [
+        "not used: one equation has fewer than 3 content words of context"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.135 (random pair 0.000) -> 0.135; strongest shared: word hermitian, word problem, word operator"
+      ],
+      "name_similarity": [
+        "'Primal problem' / 'dual problem': cosine 0.450 (random pair 0.000) -> 0.450"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "name_opposition": [
+        "opposite names: antonyms primal/dual, other words agree to 1.00"
+      ],
+      "relation_metric": [
+        "-(0.40*0.000 + 0.20*0.135 + 0.15*1.000) / 0.75 = -0.236 (order: formula, symbols, name)"
+      ],
+      "select_pairs": [
+        "stratum 'opposite' (metric -1 to 0), same paper: holds 17 of 431985 pairs; strongest opposite pairs taken first"
+      ]
+    }
+  },
+  "1408.6981-8REL1408.6981-10": {
+    "metric": -0.328,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.028 (random pair 0.031) -> 0.000; strongest shared: B, V[nn]V"
+      ],
+      "text_similarity": [
+        "not used: one equation has fewer than 3 content words of context"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.481 (random pair 0.000) -> 0.481; strongest shared: symbol B in 1408.6981, word problem, word hermitian, word operator"
+      ],
+      "name_similarity": [
+        "'Primal problem' / 'Dual problem': cosine 0.450 (random pair 0.000) -> 0.450"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "name_opposition": [
+        "opposite names: antonyms primal/dual, other words agree to 1.00"
+      ],
+      "relation_metric": [
+        "-(0.40*0.000 + 0.20*0.481 + 0.15*1.000) / 0.75 = -0.328 (order: formula, symbols, name)"
+      ],
+      "select_pairs": [
+        "stratum 'opposite' (metric -1 to 0), same paper: holds 17 of 431985 pairs; strongest opposite pairs taken first"
+      ]
+    }
+  },
+  "1408.6981-8REL1408.6981-11": {
+    "metric": -0.488,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.330 (random pair 0.031) -> 0.309; strongest shared: text:subjectto[nn](, text:subjectto[n]\\Phi, text:subjectto"
+      ],
+      "text_similarity": [
+        "not used: one equation has fewer than 3 content words of context"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.461 (random pair 0.000) -> 0.461; strongest shared: word problem, word primal, symbol \\Phi in 1408.6981, word hermitian"
+      ],
+      "name_similarity": [
+        "'Primal problem' / 'Dual problem': cosine 0.450 (random pair 0.000) -> 0.450"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "name_opposition": [
+        "opposite names: antonyms primal/dual, other words agree to 1.00"
+      ],
+      "relation_metric": [
+        "-(0.40*0.309 + 0.20*0.461 + 0.15*1.000) / 0.75 = -0.488 (order: formula, symbols, name)"
+      ],
+      "select_pairs": [
+        "stratum 'opposite' (metric -1 to 0), same paper: holds 17 of 431985 pairs; strongest opposite pairs taken first"
+      ]
+    }
+  },
+  "1408.6981-9REL1408.6981-11": {
+    "metric": -0.486,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.249 (random pair 0.031) -> 0.225; strongest shared: \\in[n]\\mathcal:K, \\mathcal:K, V[n]\\in"
+      ],
+      "text_similarity": [
+        "not used: one equation has fewer than 3 content words of context"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.623 (random pair 0.000) -> 0.623; strongest shared: word cone, symbol \\mathcal{K} in 1408.6981, word problem, word primal"
+      ],
+      "name_similarity": [
+        "'Primal problem' / 'Dual problem': cosine 0.450 (random pair 0.000) -> 0.450"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "name_opposition": [
+        "opposite names: antonyms primal/dual, other words agree to 1.00"
+      ],
+      "relation_metric": [
+        "-(0.40*0.225 + 0.20*0.623 + 0.15*1.000) / 0.75 = -0.486 (order: formula, symbols, name)"
+      ],
+      "select_pairs": [
+        "stratum 'opposite' (metric -1 to 0), same paper: holds 17 of 431985 pairs; strongest opposite pairs taken first"
+      ]
+    }
+  },
+  "1408.6981-9REL1408.6981-12": {
+    "metric": -0.259,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.087 (random pair 0.031) -> 0.058; strongest shared: V[n]\\in, \\in"
+      ],
+      "text_similarity": [
+        "not used: one equation has fewer than 3 content words of context"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.104 (random pair 0.000) -> 0.104; strongest shared: word problem, word operator"
+      ],
+      "name_similarity": [
+        "'Primal problem' / 'Dual problem': cosine 0.450 (random pair 0.000) -> 0.450"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "name_opposition": [
+        "opposite names: antonyms primal/dual, other words agree to 1.00"
+      ],
+      "relation_metric": [
+        "-(0.40*0.058 + 0.20*0.104 + 0.15*1.000) / 0.75 = -0.259 (order: formula, symbols, name)"
+      ],
+      "select_pairs": [
+        "stratum 'opposite' (metric -1 to 0), same paper: holds 17 of 431985 pairs; strongest opposite pairs taken first"
+      ]
+    }
+  },
+  "1408.6981-12REL1408.6981-20": {
+    "metric": -0.301,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.085 (random pair 0.031) -> 0.056; strongest shared: \\in[n]T, V[nn]T, \\in[nn]("
+      ],
+      "text_similarity": [
+        "not used: one equation has fewer than 3 content words of context"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.267 (random pair 0.000) -> 0.267; strongest shared: word euclidean, word complex, word space, word operator"
+      ],
+      "name_similarity": [
+        "'Dual problem' / 'primal problem': cosine 0.450 (random pair 0.000) -> 0.450"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "name_opposition": [
+        "opposite names: antonyms dual/primal, other words agree to 1.00"
+      ],
+      "relation_metric": [
+        "-(0.40*0.056 + 0.20*0.267 + 0.15*1.000) / 0.75 = -0.301 (order: formula, symbols, name)"
+      ],
+      "select_pairs": [
+        "stratum 'opposite' (metric -1 to 0), same paper: holds 17 of 431985 pairs; strongest opposite pairs taken first"
+      ]
+    }
+  },
+  "1408.6981-20REL1408.6981-21": {
+    "metric": -0.538,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.432 (random pair 0.031) -> 0.414; strongest shared: \\mathcal:X[nn]\\mathcal:Y, \\mathcal:Y, \\mathcal:X"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.381 (random pair 0.000) -> 0.381; strongest shared: problem, dual, follow"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.636 (random pair 0.000) -> 0.636; strongest shared: word euclidean, word complex, word space, symbol \\mathrm{Sep} in 1408.6981"
+      ],
+      "name_similarity": [
+        "'primal problem' / 'dual problem': cosine 0.450 (random pair 0.000) -> 0.450"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "name_opposition": [
+        "opposite names: antonyms primal/dual, other words agree to 1.00"
+      ],
+      "relation_metric": [
+        "-(0.40*0.414 + 0.25*0.381 + 0.20*0.636 + 0.15*1.000) / 1.00 = -0.538 (order: formula, text, symbols, name)"
+      ],
+      "select_pairs": [
+        "stratum 'opposite' (metric -1 to 0), same paper: holds 17 of 431985 pairs; strongest opposite pairs taken first"
+      ]
+    }
+  },
+  "1408.6981-25REL1605.06225-16": {
+    "metric": 0.194,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.375 (random pair 0.031) -> 0.355; strongest shared: ||n|\\phi, \\phi[n]\\rangle, ,|n||"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.091 (random pair 0.000) -> 0.091; strongest shared: correspond, state"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.000 (random pair 0.000) -> 0.000; strongest shared: none"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.355 + 0.25*0.091 + 0.20*0.000) / 0.85 = 0.194 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'moderate' (metric 0.15 to 0.3), different papers: holds 524 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1203.6671-8REL1411.7369-24": {
+    "metric": 0.008,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.018 (random pair 0.031) -> 0.000; strongest shared: N[n]V, V[b]V, V[n]V"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.000 (random pair 0.000) -> 0.000; strongest shared: none"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.033 (random pair 0.000) -> 0.033; strongest shared: word constant"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.000 + 0.25*0.000 + 0.20*0.033) / 0.85 = 0.008 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'no relation' (metric 0 to 0.05), different papers: holds 402897 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1308.4213-5REL1504.00906-1": {
+    "metric": 0.003,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.036 (random pair 0.031) -> 0.006; strongest shared: \\frac[on]V, V[nn]-, \\frac"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.000 (random pair 0.000) -> 0.000; strongest shared: none"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.000 (random pair 0.000) -> 0.000; strongest shared: none"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.006 + 0.25*0.000 + 0.20*0.000) / 0.85 = 0.003 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'no relation' (metric 0 to 0.05), different papers: holds 402897 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1409.1785-1REL1606.03459-1": {
+    "metric": 0.221,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.067 (random pair 0.031) -> 0.037; strongest shared: H, H[n]=, +[n]V"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.158 (random pair 0.000) -> 0.158; strongest shared: hamiltonian, let, describe, problem"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.086 (random pair 0.000) -> 0.086; strongest shared: word hamiltonian"
+      ],
+      "name_similarity": [
+        "'Hamiltonian' / 'Hamiltonian': cosine 1.000 (random pair 0.000) -> 1.000"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "name_opposition": [
+        "the names are not antonyms"
+      ],
+      "relation_metric": [
+        "+(0.40*0.037 + 0.25*0.158 + 0.20*0.086 + 0.15*1.000) / 1.00 = 0.221 (order: formula, text, symbols, name)"
+      ],
+      "select_pairs": [
+        "stratum 'moderate' (metric 0.15 to 0.3), different papers: holds 524 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1409.1785-1REL1603.05007-13": {
+    "metric": 0.235,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.116 (random pair 0.031) -> 0.088; strongest shared: H, t[n]), ([n]t"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.105 (random pair 0.000) -> 0.105; strongest shared: hamiltonian, system"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.118 (random pair 0.000) -> 0.118; strongest shared: word hamiltonian"
+      ],
+      "name_similarity": [
+        "'Hamiltonian' / 'Hamiltonian': cosine 1.000 (random pair 0.000) -> 1.000"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "name_opposition": [
+        "the names are not antonyms"
+      ],
+      "relation_metric": [
+        "+(0.40*0.088 + 0.25*0.105 + 0.20*0.118 + 0.15*1.000) / 1.00 = 0.235 (order: formula, text, symbols, name)"
+      ],
+      "select_pairs": [
+        "stratum 'moderate' (metric 0.15 to 0.3), different papers: holds 524 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1409.1785-10REL1507.00194-15": {
+    "metric": 0.189,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.006 (random pair 0.031) -> 0.000; strongest shared: -, V[b]V, V[n]="
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.118 (random pair 0.000) -> 0.118; strongest shared: hamiltonian, eigenstate, form, state"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.046 (random pair 0.000) -> 0.046; strongest shared: word hamiltonian"
+      ],
+      "name_similarity": [
+        "'Hamiltonian' / 'Hamiltonian': cosine 1.000 (random pair 0.000) -> 1.000"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "name_opposition": [
+        "the names are not antonyms"
+      ],
+      "relation_metric": [
+        "+(0.40*0.000 + 0.25*0.118 + 0.20*0.046 + 0.15*1.000) / 1.00 = 0.189 (order: formula, text, symbols, name)"
+      ],
+      "select_pairs": [
+        "stratum 'moderate' (metric 0.15 to 0.3), different papers: holds 524 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1010.2367-11REL1212.0319-6": {
+    "metric": 0.009,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.024 (random pair 0.031) -> 0.000; strongest shared: V[nn]+, +[n]V, +"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.030 (random pair 0.000) -> 0.030; strongest shared: form, state"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.000 (random pair 0.000) -> 0.000; strongest shared: none"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.000 + 0.25*0.030 + 0.20*0.000) / 0.85 = 0.009 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'no relation' (metric 0 to 0.05), different papers: holds 402897 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1010.2367-12REL1010.2367-16": {
+    "metric": 0.42,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.765 (random pair 0.031) -> 0.758; strongest shared: c|n||, ||n|c, ||nn||"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.000 (random pair 0.000) -> 0.000; strongest shared: none"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.582 (random pair 0.000) -> 0.582; strongest shared: symbol c in 1010.2367, word angle"
+      ],
+      "name_similarity": [
+        "'triangle inequalities' / 'cosine rule': cosine 0.000 (random pair 0.000) -> 0.000"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "name_opposition": [
+        "the names are not antonyms"
+      ],
+      "relation_metric": [
+        "+(0.40*0.758 + 0.25*0.000 + 0.20*0.582 + 0.15*0.000) / 1.00 = 0.42 (order: formula, text, symbols, name)"
+      ],
+      "select_pairs": [
+        "stratum 'strong' (metric 0.3 to 0.5), same paper: holds 1164 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1010.2367-21REL1605.06225-18": {
+    "metric": 0.05,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.103 (random pair 0.031) -> 0.074; strongest shared: \\phi, N[nn]+, ([nn]V"
+      ],
+      "text_similarity": [
+        "not used: one equation has fewer than 3 content words of context"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.000 (random pair 0.000) -> 0.000; strongest shared: none"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.074 + 0.20*0.000) / 0.60 = 0.05 (order: formula, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'weak' (metric 0.05 to 0.15), different papers: holds 18745 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1605.06225-5REL1605.06225-6": {
+    "metric": 0.392,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.309 (random pair 0.031) -> 0.287; strongest shared: \\Phi[nn]t, \\Phi[b]n, t[nn]\\rangle"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.305 (random pair 0.000) -> 0.305; strongest shared: lewis, riesenfeld, phase, solution"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.712 (random pair 0.000) -> 0.712; strongest shared: symbol \\Phi_{n} in 1605.06225, symbol \\alpha_{n} in 1605.06225, word lewis, word riesenfeld"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.287 + 0.25*0.305 + 0.20*0.712) / 0.85 = 0.392 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'strong' (metric 0.3 to 0.5), same paper: holds 1164 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1605.06225-5REL1507.00194-6": {
+    "metric": 0.113,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.216 (random pair 0.031) -> 0.191; strongest shared: )[n]\\rangle, t[nn]\\rangle, V[nn]\\rangle"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.031 (random pair 0.000) -> 0.031; strongest shared: phase"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.060 (random pair 0.000) -> 0.060; strongest shared: word state, word time"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.191 + 0.25*0.031 + 0.20*0.060) / 0.85 = 0.113 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'weak' (metric 0.05 to 0.15), different papers: holds 18745 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1605.06225-7REL1507.00194-1": {
+    "metric": 0.344,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.431 (random pair 0.031) -> 0.413; strongest shared: H[nn]H, H[n]+, H"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.284 (random pair 0.000) -> 0.284; strongest shared: hamiltonian, interaction, total, picture"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.246 (random pair 0.000) -> 0.246; strongest shared: word system, word hamiltonian, word total"
+      ],
+      "name_similarity": [
+        "'interaction Hamiltonian of the whole system' / 'total Hamiltonian of the hybrid systems': cosine 0.393 (random pair 0.000) -> 0.393"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "name_opposition": [
+        "the names are not antonyms"
+      ],
+      "relation_metric": [
+        "+(0.40*0.413 + 0.25*0.284 + 0.20*0.246 + 0.15*0.393) / 1.00 = 0.344 (order: formula, text, symbols, name)"
+      ],
+      "select_pairs": [
+        "stratum 'strong' (metric 0.3 to 0.5), different papers: holds 24 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1605.06225-8REL1603.05007-5": {
+    "metric": 0.301,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.364 (random pair 0.031) -> 0.344; strongest shared: g|n||, \\rangle[n]\\langle, V[nn]\\langle"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.300 (random pair 0.000) -> 0.300; strongest shared: cavity, interaction, simplicity, strength"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.215 (random pair 0.000) -> 0.215; strongest shared: word excited, word dependent, word state, word time"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.344 + 0.25*0.300 + 0.20*0.215) / 0.85 = 0.301 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'strong' (metric 0.3 to 0.5), different papers: holds 24 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1605.06225-9REL1605.06225-19": {
+    "metric": 0.138,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.066 (random pair 0.031) -> 0.037; strongest shared: a, H[b]a, H[nn]\\sum"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.161 (random pair 0.000) -> 0.161; strongest shared: system, hamiltonian"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.313 (random pair 0.000) -> 0.313; strongest shared: word interaction, word hamiltonian, symbol H in 1605.06225, word dependent"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.037 + 0.25*0.161 + 0.20*0.313) / 0.85 = 0.138 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'weak' (metric 0.05 to 0.15), same paper: holds 2850 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1605.06225-9REL1603.05007-5": {
+    "metric": 0.356,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.429 (random pair 0.031) -> 0.411; strongest shared: g|n||, g[b]i, \\langle[nb]i"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.300 (random pair 0.000) -> 0.300; strongest shared: cavity, interaction, simplicity, strength"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.316 (random pair 0.000) -> 0.316; strongest shared: word excited, word state, word cavity, word hamiltonian"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.411 + 0.25*0.300 + 0.20*0.316) / 0.85 = 0.356 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'strong' (metric 0.3 to 0.5), different papers: holds 24 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1605.06225-10REL1605.06225-11": {
+    "metric": 0.728,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.868 (random pair 0.031) -> 0.864; strongest shared: \\rangle[b]N, \\rangle|n||, \\rangle[b]2"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 1.000 (random pair 0.000) -> 1.000; strongest shared: dark, subspace, evolve, system"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.118 (random pair 0.000) -> 0.118; strongest shared: word state"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.864 + 0.25*1.000 + 0.20*0.118) / 0.85 = 0.728 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'very strong' (metric 0.5 to 1), same paper: holds 636 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1605.06225-10REL1605.06225-14": {
+    "metric": 0.747,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.848 (random pair 0.031) -> 0.843; strongest shared: \\rangle[b]N, \\rangle|n||, \\rangle[nn]0"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 1.000 (random pair 0.000) -> 1.000; strongest shared: dark, subspace, evolve, system"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.239 (random pair 0.000) -> 0.239; strongest shared: word excited, word state"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.843 + 0.25*1.000 + 0.20*0.239) / 0.85 = 0.747 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'very strong' (metric 0.5 to 1), same paper: holds 636 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1605.06225-13REL1603.05007-19": {
+    "metric": 0.067,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.124 (random pair 0.031) -> 0.097; strongest shared: ||n|g, N[n]\\rangle, 0[n]\\rangle"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.000 (random pair 0.000) -> 0.000; strongest shared: none"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.089 (random pair 0.000) -> 0.089; strongest shared: word state"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.097 + 0.25*0.000 + 0.20*0.089) / 0.85 = 0.067 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'weak' (metric 0.05 to 0.15), different papers: holds 18745 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1605.06225-14REL1605.06225-20": {
+    "metric": 0.086,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.088 (random pair 0.031) -> 0.059; strongest shared: ||nn|\\rangle, V[n]\\rangle, \\rangle"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.158 (random pair 0.000) -> 0.158; strongest shared: system, state, hamiltonian"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.049 (random pair 0.000) -> 0.049; strongest shared: word state"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.059 + 0.25*0.158 + 0.20*0.049) / 0.85 = 0.086 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'weak' (metric 0.05 to 0.15), same paper: holds 2850 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1605.06225-15REL1603.05007-2": {
+    "metric": 0.328,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.579 (random pair 0.031) -> 0.566; strongest shared: \\rangle|n||, \\rangle[b]N, \\rangle[nn]N"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.157 (random pair 0.000) -> 0.157; strongest shared: evolve, system, state"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.065 (random pair 0.000) -> 0.065; strongest shared: word state"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.566 + 0.25*0.157 + 0.20*0.065) / 0.85 = 0.328 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'strong' (metric 0.3 to 0.5), different papers: holds 24 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1002.5046-7REL1407.6340-5": {
+    "metric": 0.158,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.055 (random pair 0.031) -> 0.025; strongest shared: V[n]-, -[n]V, -"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.271 (random pair 0.000) -> 0.271; strongest shared: parameter, normalize, differential, equation"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.000 (random pair 0.000) -> 0.000; strongest shared: none"
+      ],
+      "name_similarity": [
+        "'full differential equation' / 'first-order nonlinear ordinary differential equations': cosine 0.534 (random pair 0.000) -> 0.534"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "name_opposition": [
+        "the names are not antonyms"
+      ],
+      "relation_metric": [
+        "+(0.40*0.025 + 0.25*0.271 + 0.20*0.000 + 0.15*0.534) / 1.00 = 0.158 (order: formula, text, symbols, name)"
+      ],
+      "select_pairs": [
+        "stratum 'moderate' (metric 0.15 to 0.3), different papers: holds 524 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1607.00674-3REL1306.0967-2": {
+    "metric": 0.068,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.135 (random pair 0.031) -> 0.107; strongest shared: t[n],, t, ([n]t"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.060 (random pair 0.000) -> 0.060; strongest shared: equation"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.000 (random pair 0.000) -> 0.000; strongest shared: none"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.107 + 0.25*0.060 + 0.20*0.000) / 0.85 = 0.068 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'weak' (metric 0.05 to 0.15), different papers: holds 18745 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1607.00674-7REL1607.00674-18": {
+    "metric": 0.261,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.266 (random pair 0.031) -> 0.242; strongest shared: t[nn]x, ,[n]x, t[n],"
+      ],
+      "text_similarity": [
+        "not used: one equation has fewer than 3 content words of context"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.299 (random pair 0.000) -> 0.299; strongest shared: symbol t in 1607.00674, word filtering, word discrete, word problem"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.242 + 0.20*0.299) / 0.60 = 0.261 (order: formula, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'moderate' (metric 0.15 to 0.3), same paper: holds 2358 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1607.00674-12REL1607.00674-14": {
+    "metric": 0.753,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.625 (random pair 0.031) -> 0.613; strongest shared: ,[nb]t, x[n]), ([n]x"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 1.000 (random pair 0.000) -> 1.000; strongest shared: adopt, following, model"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.726 (random pair 0.000) -> 0.726; strongest shared: word function, symbol B_{t} in 1607.00674, symbol \\theta_{t} in 1607.00674, symbol g in 1607.00674"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.613 + 0.25*1.000 + 0.20*0.726) / 0.85 = 0.753 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'very strong' (metric 0.5 to 1), same paper: holds 636 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1607.00674-12REL1607.00674-23": {
+    "metric": 0.172,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.089 (random pair 0.031) -> 0.060; strongest shared: ,[nn],, t[n],, t"
+      ],
+      "text_similarity": [
+        "not used: one equation has fewer than 3 content words of context"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.395 (random pair 0.000) -> 0.395; strongest shared: word function, symbol t in 1607.00674, word filtering, word discrete"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.060 + 0.20*0.395) / 0.60 = 0.172 (order: formula, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'moderate' (metric 0.15 to 0.3), same paper: holds 2358 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1606.03459-5REL1606.03459-7": {
+    "metric": 0.592,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.778 (random pair 0.031) -> 0.771; strongest shared: \\mathrm:r, t[b]\\mathrm:r, \\mathrm:av"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.253 (random pair 0.000) -> 0.253; strongest shared: confirm, start, single, sum"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.661 (random pair 0.000) -> 0.661; strongest shared: symbol \\psi in 1606.03459, symbol t_{\\mathrm{av}} in 1606.03459, symbol f in 1606.03459, symbol n in 1606.03459"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.771 + 0.25*0.253 + 0.20*0.661) / 0.85 = 0.592 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'very strong' (metric 0.5 to 1), same paper: holds 636 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1606.03459-6REL1511.05133-24": {
+    "metric": 0.007,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.031 (random pair 0.031) -> 0.000; strongest shared: =[n]N, V[n],, ,"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.025 (random pair 0.000) -> 0.025; strongest shared: sum"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.000 (random pair 0.000) -> 0.000; strongest shared: none"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.000 + 0.25*0.025 + 0.20*0.000) / 0.85 = 0.007 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'no relation' (metric 0 to 0.05), different papers: holds 402897 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1606.03459-14REL1606.03459-25": {
+    "metric": 0.069,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.021 (random pair 0.031) -> 0.000; strongest shared: \\tau, V[nn]V, ([n]V"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.019 (random pair 0.000) -> 0.019; strongest shared: show"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.270 (random pair 0.000) -> 0.270; strongest shared: word pauli, symbol \\tau in 1606.03459, word matrix"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.000 + 0.25*0.019 + 0.20*0.270) / 0.85 = 0.069 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'weak' (metric 0.05 to 0.15), same paper: holds 2850 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1606.03459-17REL1606.03459-25": {
+    "metric": 0.084,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.025 (random pair 0.031) -> 0.000; strongest shared: V[b]V, H, V[a]V"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.013 (random pair 0.000) -> 0.013; strongest shared: hamiltonian"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.180 (random pair 0.000) -> 0.180; strongest shared: symbol H in 1606.03459, word hamiltonian, word matrix, word drive"
+      ],
+      "name_similarity": [
+        "'effective Hamiltonian in this moving frame' / 'Hamiltonian': cosine 0.298 (random pair 0.000) -> 0.298"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "name_opposition": [
+        "the names are not antonyms"
+      ],
+      "relation_metric": [
+        "+(0.40*0.000 + 0.25*0.013 + 0.20*0.180 + 0.15*0.298) / 1.00 = 0.084 (order: formula, text, symbols, name)"
+      ],
+      "select_pairs": [
+        "stratum 'weak' (metric 0.05 to 0.15), same paper: holds 2850 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1606.03459-18REL1602.06271-20": {
+    "metric": 0.061,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.143 (random pair 0.031) -> 0.116; strongest shared: e[an]i, -[n]i, V[an]V"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.000 (random pair 0.000) -> 0.000; strongest shared: none"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.026 (random pair 0.000) -> 0.026; strongest shared: word time"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.116 + 0.25*0.000 + 0.20*0.026) / 0.85 = 0.061 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'weak' (metric 0.05 to 0.15), different papers: holds 18745 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1606.03459-24REL1603.05007-13": {
+    "metric": 0.242,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.101 (random pair 0.031) -> 0.073; strongest shared: H, V[a]\\dagger, \\dagger"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.051 (random pair 0.000) -> 0.051; strongest shared: hamiltonian"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.251 (random pair 0.000) -> 0.251; strongest shared: word hamiltonian, word drive"
+      ],
+      "name_similarity": [
+        "'Hamiltonian' / 'Hamiltonian': cosine 1.000 (random pair 0.000) -> 1.000"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "name_opposition": [
+        "the names are not antonyms"
+      ],
+      "relation_metric": [
+        "+(0.40*0.073 + 0.25*0.051 + 0.20*0.251 + 0.15*1.000) / 1.00 = 0.242 (order: formula, text, symbols, name)"
+      ],
+      "select_pairs": [
+        "stratum 'moderate' (metric 0.15 to 0.3), different papers: holds 524 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1606.03459-24REL1309.6507-17": {
+    "metric": 0.202,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.105 (random pair 0.031) -> 0.077; strongest shared: V[a]\\dagger, \\dagger, H[a]0"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.036 (random pair 0.000) -> 0.036; strongest shared: hamiltonian"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.063 (random pair 0.000) -> 0.063; strongest shared: word hamiltonian"
+      ],
+      "name_similarity": [
+        "'Hamiltonian' / 'Hamiltonian': cosine 1.000 (random pair 0.000) -> 1.000"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "name_opposition": [
+        "the names are not antonyms"
+      ],
+      "relation_metric": [
+        "+(0.40*0.077 + 0.25*0.036 + 0.20*0.063 + 0.15*1.000) / 1.00 = 0.202 (order: formula, text, symbols, name)"
+      ],
+      "select_pairs": [
+        "stratum 'moderate' (metric 0.15 to 0.3), different papers: holds 524 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1304.6226-15REL1304.6226-23": {
+    "metric": 0.335,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.295 (random pair 0.031) -> 0.273; strongest shared: \\tilde:\\Phi[a]\\prime, \\tilde:\\Phi, \\tilde:\\Phi[n]("
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.060 (random pair 0.000) -> 0.060; strongest shared: self"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.802 (random pair 0.000) -> 0.802; strongest shared: symbol g in 1304.6226, word parameter, symbol c in 1304.6226, word stabilization"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.273 + 0.25*0.060 + 0.20*0.802) / 0.85 = 0.335 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'strong' (metric 0.3 to 0.5), same paper: holds 1164 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1304.6226-17REL1112.0649-7": {
+    "metric": 0.027,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.047 (random pair 0.031) -> 0.016; strongest shared: =[n]g, k, g"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.000 (random pair 0.000) -> 0.000; strongest shared: none"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.082 (random pair 0.000) -> 0.082; strongest shared: word parameter"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.016 + 0.25*0.000 + 0.20*0.082) / 0.85 = 0.027 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'no relation' (metric 0 to 0.05), different papers: holds 402897 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1203.1873-11REL1210.7801-4": {
+    "metric": 0.052,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.117 (random pair 0.031) -> 0.090; strongest shared: \\frac[oa]2, \\frac[oa]N, V[a]N"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.035 (random pair 0.000) -> 0.035; strongest shared: equation"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.000 (random pair 0.000) -> 0.000; strongest shared: none"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.090 + 0.25*0.035 + 0.20*0.000) / 0.85 = 0.052 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'weak' (metric 0.05 to 0.15), different papers: holds 18745 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1203.1873-14REL1507.00194-11": {
+    "metric": 0.173,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.149 (random pair 0.031) -> 0.122; strongest shared: L[n](, V[a]N, =[nn]e"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.358 (random pair 0.000) -> 0.358; strongest shared: laguerre, polynomial, generalized, expression"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.046 (random pair 0.000) -> 0.046; strongest shared: word function"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.122 + 0.25*0.358 + 0.20*0.046) / 0.85 = 0.173 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'moderate' (metric 0.15 to 0.3), different papers: holds 524 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1203.1873-18REL1203.1873-19": {
+    "metric": 0.691,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.777 (random pair 0.031) -> 0.770; strongest shared: n[n]k, \\phi[n]), ([n]\\eta"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.453 (random pair 0.000) -> 0.453; strongest shared: conservation, condition, invariant, conjunction"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.832 (random pair 0.000) -> 0.832; strongest shared: word wave, word quantum, symbol \\Phi in 1203.1873, symbol \\psi in 1203.1873"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.770 + 0.25*0.453 + 0.20*0.832) / 0.85 = 0.691 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'very strong' (metric 0.5 to 1), same paper: holds 636 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1206.3830-3REL1210.5747-14": {
+    "metric": 0.055,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.007 (random pair 0.031) -> 0.000; strongest shared: 0, ,, V[nn]V"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.067 (random pair 0.000) -> 0.067; strongest shared: probability, distribution, function"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.000 (random pair 0.000) -> 0.000; strongest shared: none"
+      ],
+      "name_similarity": [
+        "'probabilities of the measurement outcomes' / 'probability measure': cosine 0.256 (random pair 0.000) -> 0.256"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "name_opposition": [
+        "the names are not antonyms"
+      ],
+      "relation_metric": [
+        "+(0.40*0.000 + 0.25*0.067 + 0.20*0.000 + 0.15*0.256) / 1.00 = 0.055 (order: formula, text, symbols, name)"
+      ],
+      "select_pairs": [
+        "stratum 'weak' (metric 0.05 to 0.15), different papers: holds 18745 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1112.0649-3REL1112.0649-8": {
+    "metric": 0.984,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.961 (random pair 0.031) -> 0.959; strongest shared: ,[n]Z, Z[n],, Z[nn]Z"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 1.000 (random pair 0.000) -> 1.000; strongest shared: session, key, output"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 1.000 (random pair 0.000) -> 1.000; strongest shared: symbol k in 1112.0649, word security, word parameter"
+      ],
+      "name_similarity": [
+        "'session key' / 'session key': cosine 1.000 (random pair 0.000) -> 1.000"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "name_opposition": [
+        "the names are not antonyms"
+      ],
+      "relation_metric": [
+        "+(0.40*0.959 + 0.25*1.000 + 0.20*1.000 + 0.15*1.000) / 1.00 = 0.984 (order: formula, text, symbols, name)"
+      ],
+      "select_pairs": [
+        "stratum 'very strong' (metric 0.5 to 1), same paper: holds 636 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1511.05133-5REL1511.05133-20": {
+    "metric": 0.08,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.147 (random pair 0.031) -> 0.120; strongest shared: \\bm:x[a]k, \\bm:x, k"
+      ],
+      "text_similarity": [
+        "not used: one equation has fewer than 3 content words of context"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.000 (random pair 0.000) -> 0.000; strongest shared: none"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.120 + 0.20*0.000) / 0.60 = 0.08 (order: formula, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'weak' (metric 0.05 to 0.15), same paper: holds 2850 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1511.05133-10REL1511.05133-12": {
+    "metric": 0.295,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.316 (random pair 0.031) -> 0.295; strongest shared: k[n]+, k[nn]1, +[n]1"
+      ],
+      "text_similarity": [
+        "not used: one equation has fewer than 3 content words of context"
+      ],
+      "symbol_similarity": [
+        "not used: one equation has no symbol with a meaning"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.295) / 0.40 = 0.295 (order: formula)"
+      ],
+      "select_pairs": [
+        "stratum 'moderate' (metric 0.15 to 0.3), same paper: holds 2358 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1511.05133-10REL1210.7801-20": {
+    "metric": 0.015,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.052 (random pair 0.031) -> 0.022; strongest shared: ([n]V, +, V[n])"
+      ],
+      "text_similarity": [
+        "not used: one equation has fewer than 3 content words of context"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.000 (random pair 0.000) -> 0.000; strongest shared: none"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.022 + 0.20*0.000) / 0.60 = 0.015 (order: formula, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'no relation' (metric 0 to 0.05), different papers: holds 402897 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1511.05133-12REL1207.6488-19": {
+    "metric": 0.32,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.341 (random pair 0.031) -> 0.320; strongest shared: k[n]+, k[nn]1, 1[n])"
+      ],
+      "text_similarity": [
+        "not used: one equation has fewer than 3 content words of context"
+      ],
+      "symbol_similarity": [
+        "not used: one equation has no symbol with a meaning"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.320) / 0.40 = 0.32 (order: formula)"
+      ],
+      "select_pairs": [
+        "stratum 'strong' (metric 0.3 to 0.5), different papers: holds 24 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1210.5747-1REL1210.5747-3": {
+    "metric": 0.535,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.496 (random pair 0.031) -> 0.480; strongest shared: ([n]\\mathcal:N, \\mathcal:N[n]), \\mathcal:N"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.447 (random pair 0.000) -> 0.447; strongest shared: adjoint, self, affiliate, family"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.756 (random pair 0.000) -> 0.756; strongest shared: word algebra, symbol \\mathcal{P} in 1210.5747, symbol \\mathcal{N} in 1210.5747, word boolean"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.480 + 0.25*0.447 + 0.20*0.756) / 0.85 = 0.535 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'very strong' (metric 0.5 to 1), same paper: holds 636 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1210.5747-4REL1210.5747-18": {
+    "metric": 0.056,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.032 (random pair 0.031) -> 0.001; strongest shared: :, V[a]V, V[nn]V"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.188 (random pair 0.000) -> 0.188; strongest shared: adjoint, left, preserve, function"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.000 (random pair 0.000) -> 0.000; strongest shared: none"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.001 + 0.25*0.188 + 0.20*0.000) / 0.85 = 0.056 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'weak' (metric 0.05 to 0.15), same paper: holds 2850 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1210.5747-17REL1210.5747-19": {
+    "metric": 0.028,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.022 (random pair 0.031) -> 0.000; strongest shared: ([nn]), V[nn]V, V[n]("
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.097 (random pair 0.000) -> 0.097; strongest shared: complete, respect"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.000 (random pair 0.000) -> 0.000; strongest shared: none"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.000 + 0.25*0.097 + 0.20*0.000) / 0.85 = 0.028 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'no relation' (metric 0 to 0.05), same paper: holds 2769 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1507.00194-1REL1411.7369-21": {
+    "metric": 0.341,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.411 (random pair 0.031) -> 0.392; strongest shared: H[nn]H, H[n]+, +[n]H"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.192 (random pair 0.000) -> 0.192; strongest shared: hamiltonian, total, frequency, system"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.229 (random pair 0.000) -> 0.229; strongest shared: word hamiltonian, word total"
+      ],
+      "name_similarity": [
+        "'total Hamiltonian of the hybrid systems' / 'total Hamiltonian': cosine 0.603 (random pair 0.000) -> 0.603"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "name_opposition": [
+        "the names are not antonyms"
+      ],
+      "relation_metric": [
+        "+(0.40*0.392 + 0.25*0.192 + 0.20*0.229 + 0.15*0.603) / 1.00 = 0.341 (order: formula, text, symbols, name)"
+      ],
+      "select_pairs": [
+        "stratum 'strong' (metric 0.3 to 0.5), different papers: holds 24 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1507.00194-4REL1507.00194-21": {
+    "metric": 0.026,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.028 (random pair 0.031) -> 0.000; strongest shared: V[nn]], e, ]"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.000 (random pair 0.000) -> 0.000; strongest shared: none"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.132 (random pair 0.000) -> 0.132; strongest shared: symbol e in 1507.00194, word excited, word state"
+      ],
+      "name_similarity": [
+        "'Hamiltonians of the two-level system' / 'time evolution of the excited state population': cosine 0.000 (random pair 0.000) -> 0.000"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "name_opposition": [
+        "the names are not antonyms"
+      ],
+      "relation_metric": [
+        "+(0.40*0.000 + 0.25*0.000 + 0.20*0.132 + 0.15*0.000) / 1.00 = 0.026 (order: formula, text, symbols, name)"
+      ],
+      "select_pairs": [
+        "stratum 'no relation' (metric 0 to 0.05), same paper: holds 2769 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1507.00194-8REL1603.05007-4": {
+    "metric": 0.251,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.244 (random pair 0.031) -> 0.220; strongest shared: +[n]H, H[nn]H, H[n]+"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.168 (random pair 0.000) -> 0.168; strongest shared: cavity, hamiltonian"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.153 (random pair 0.000) -> 0.153; strongest shared: word system, word hamiltonian"
+      ],
+      "name_similarity": [
+        "'Hamiltonian' / 'Hamiltonian of the system': cosine 0.600 (random pair 0.000) -> 0.600"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "name_opposition": [
+        "the names are not antonyms"
+      ],
+      "relation_metric": [
+        "+(0.40*0.220 + 0.25*0.168 + 0.20*0.153 + 0.15*0.600) / 1.00 = 0.251 (order: formula, text, symbols, name)"
+      ],
+      "select_pairs": [
+        "stratum 'moderate' (metric 0.15 to 0.3), different papers: holds 524 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1507.00194-10REL1205.0590-20": {
+    "metric": 0.058,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.039 (random pair 0.031) -> 0.009; strongest shared: A, -[n]1, ([nn]V"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.169 (random pair 0.000) -> 0.169; strongest shared: matrix, obtain"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.019 (random pair 0.000) -> 0.019; strongest shared: word operator"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.009 + 0.25*0.169 + 0.20*0.019) / 0.85 = 0.058 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'weak' (metric 0.05 to 0.15), different papers: holds 18745 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1507.00194-16REL1507.00194-18": {
+    "metric": 0.164,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.015 (random pair 0.031) -> 0.000; strongest shared: m, -, ="
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.427 (random pair 0.000) -> 0.427; strongest shared: eigenfrequencie, eigenstate, hamiltonian, correspond"
+      ],
+      "symbol_similarity": [
+        "not used: one equation has no symbol with a meaning"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.000 + 0.25*0.427) / 0.65 = 0.164 (order: formula, text)"
+      ],
+      "select_pairs": [
+        "stratum 'moderate' (metric 0.15 to 0.3), same paper: holds 2358 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1306.0967-14REL1306.0967-15": {
+    "metric": 0.428,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.788 (random pair 0.031) -> 0.782; strongest shared: \\frac[u]E, ([nn]E, 2[nb]z"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.000 (random pair 0.000) -> 0.000; strongest shared: none"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.575 (random pair 0.000) -> 0.575; strongest shared: symbol m in 1306.0967, symbol E in 1306.0967, word mass, word eigenvalue"
+      ],
+      "name_similarity": [
+        "'total current' / 'velocity field': cosine 0.000 (random pair 0.000) -> 0.000"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "name_opposition": [
+        "the names are not antonyms"
+      ],
+      "relation_metric": [
+        "+(0.40*0.782 + 0.25*0.000 + 0.20*0.575 + 0.15*0.000) / 1.00 = 0.428 (order: formula, text, symbols, name)"
+      ],
+      "select_pairs": [
+        "stratum 'strong' (metric 0.3 to 0.5), same paper: holds 1164 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1206.1495-18REL1206.1495-24": {
+    "metric": 0.515,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.423 (random pair 0.031) -> 0.405; strongest shared: u[na]2, u|n||, ||na|f"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.659 (random pair 0.000) -> 0.659; strongest shared: scatter, square, electron, amplitude"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.556 (random pair 0.000) -> 0.556; strongest shared: symbol r_{0} in 1206.1495, word electron, word classical, symbol V in 1206.1495"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.405 + 0.25*0.659 + 0.20*0.556) / 0.85 = 0.515 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'very strong' (metric 0.5 to 1), same paper: holds 636 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1309.4655-17REL1309.4655-21": {
+    "metric": 0.324,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.306 (random pair 0.031) -> 0.284; strongest shared: ([n]r, r[n]), ,[nb]t"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.409 (random pair 0.000) -> 0.409; strongest shared: brownian, network, mckean, vlasov"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.296 (random pair 0.000) -> 0.296; strongest shared: symbol b in 1309.4655, symbol \\tau in 1309.4655, word quantity, symbol t in 1309.4655"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.284 + 0.25*0.409 + 0.20*0.296) / 0.85 = 0.324 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'strong' (metric 0.3 to 0.5), same paper: holds 1164 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1603.05007-4REL1411.7369-15": {
+    "metric": 0.348,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.545 (random pair 0.031) -> 0.531; strongest shared: H[nn]H, H[n]+, +[n]H"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.230 (random pair 0.000) -> 0.230; strongest shared: hamiltonian, system"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.136 (random pair 0.000) -> 0.136; strongest shared: word hamiltonian"
+      ],
+      "name_similarity": [
+        "'Hamiltonian of the system' / 'total Hamiltonian': cosine 0.337 (random pair 0.000) -> 0.337"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "name_opposition": [
+        "the names are not antonyms"
+      ],
+      "relation_metric": [
+        "+(0.40*0.531 + 0.25*0.230 + 0.20*0.136 + 0.15*0.337) / 1.00 = 0.348 (order: formula, text, symbols, name)"
+      ],
+      "select_pairs": [
+        "stratum 'strong' (metric 0.3 to 0.5), different papers: holds 24 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1603.05007-10REL1603.05007-11": {
+    "metric": 0.013,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.051 (random pair 0.031) -> 0.021; strongest shared: ([n]t, V[nn]), t"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.000 (random pair 0.000) -> 0.000; strongest shared: none"
+      ],
+      "symbol_similarity": [
+        "not used: one equation has no symbol with a meaning"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.021 + 0.25*0.000) / 0.65 = 0.013 (order: formula, text)"
+      ],
+      "select_pairs": [
+        "stratum 'no relation' (metric 0 to 0.05), same paper: holds 2769 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1212.0319-17REL1212.0319-18": {
+    "metric": 0.653,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.514 (random pair 0.031) -> 0.499; strongest shared: ([n]\\rho, \\rho[n]), \\rho"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.733 (random pair 0.000) -> 0.733; strongest shared: buscemi, gour, kim, equality"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.862 (random pair 0.000) -> 0.862; strongest shared: symbol C in 1212.0319, word purify, symbol S in 1212.0319, word conditional"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.499 + 0.25*0.733 + 0.20*0.862) / 0.85 = 0.653 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'very strong' (metric 0.5 to 1), same paper: holds 636 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1503.02417-3REL1503.02417-11": {
+    "metric": 0.097,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.105 (random pair 0.031) -> 0.077; strongest shared: G, G[n]), V|n||"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.000 (random pair 0.000) -> 0.000; strongest shared: none"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.259 (random pair 0.000) -> 0.259; strongest shared: word tree, word partial, word current, symbol P in 1503.02417"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.077 + 0.25*0.000 + 0.20*0.259) / 0.85 = 0.097 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'weak' (metric 0.05 to 0.15), same paper: holds 2850 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1503.02417-4REL1503.02417-8": {
+    "metric": 0.159,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.211 (random pair 0.031) -> 0.186; strongest shared: P[nn]r, ([n]r, r|n||"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.000 (random pair 0.000) -> 0.000; strongest shared: none"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.421 (random pair 0.000) -> 0.421; strongest shared: word tree, word current, symbol r in 1503.02417, word customer"
+      ],
+      "name_similarity": [
+        "'predictive probability of a rule' / 'tree score': cosine 0.000 (random pair 0.000) -> 0.000"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "name_opposition": [
+        "the names are not antonyms"
+      ],
+      "relation_metric": [
+        "+(0.40*0.186 + 0.25*0.000 + 0.20*0.421 + 0.15*0.000) / 1.00 = 0.159 (order: formula, text, symbols, name)"
+      ],
+      "select_pairs": [
+        "stratum 'moderate' (metric 0.15 to 0.3), same paper: holds 2358 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1505.02085-1REL1505.02085-20": {
+    "metric": 0.0,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.015 (random pair 0.031) -> 0.000; strongest shared: V[nn]V, 1, 2"
+      ],
+      "text_similarity": [
+        "not used: one equation has fewer than 3 content words of context"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.000 (random pair 0.000) -> 0.000; strongest shared: none"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.000 + 0.20*0.000) / 0.60 = 0.0 (order: formula, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'no relation' (metric 0 to 0.05), same paper: holds 2769 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1505.02085-5REL1505.02085-7": {
+    "metric": 0.626,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.756 (random pair 0.031) -> 0.749; strongest shared: V[a](, W[a](, V[an]N"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.284 (random pair 0.000) -> 0.284; strongest shared: user, leakage, relevant, denote"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.809 (random pair 0.000) -> 0.809; strongest shared: word message, symbol W^{(1)} in 1505.02085, symbol W in 1505.02085, symbol Z in 1505.02085"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.749 + 0.25*0.284 + 0.20*0.809) / 0.85 = 0.626 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'very strong' (metric 0.5 to 1), same paper: holds 636 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1505.02085-10REL1505.02085-17": {
+    "metric": 0.728,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.887 (random pair 0.031) -> 0.883; strongest shared: X, I[nn]X, X[n];"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.346 (random pair 0.000) -> 0.346; strongest shared: satisfy, eve, rate, random"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.894 (random pair 0.000) -> 0.894; strongest shared: word symbol, symbol Y in 1505.02085, symbol X in 1505.02085, word random"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.883 + 0.25*0.346 + 0.20*0.894) / 0.85 = 0.728 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'very strong' (metric 0.5 to 1), same paper: holds 636 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1505.02085-11REL1505.02085-23": {
+    "metric": 0.588,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.744 (random pair 0.031) -> 0.736; strongest shared: X, I[nn]X, X[n];"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.090 (random pair 0.000) -> 0.090; strongest shared: rate"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.914 (random pair 0.000) -> 0.914; strongest shared: word symbol, symbol R_{2} in 1505.02085, symbol Y in 1505.02085, symbol X in 1505.02085"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.736 + 0.25*0.090 + 0.20*0.914) / 0.85 = 0.588 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'very strong' (metric 0.5 to 1), same paper: holds 636 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1505.02085-20REL1204.6375-7": {
+    "metric": 0.061,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.104 (random pair 0.031) -> 0.075; strongest shared: X, Y, ([n]X"
+      ],
+      "text_similarity": [
+        "not used: one equation has fewer than 3 content words of context"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.034 (random pair 0.000) -> 0.034; strongest shared: word variable"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.075 + 0.20*0.034) / 0.60 = 0.061 (order: formula, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'weak' (metric 0.05 to 0.15), different papers: holds 18745 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1202.5111-1REL1202.5111-22": {
+    "metric": 0.002,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.034 (random pair 0.031) -> 0.003; strongest shared: V[nb]N, V[n]V, V[b]N"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.000 (random pair 0.000) -> 0.000; strongest shared: none"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.000 (random pair 0.000) -> 0.000; strongest shared: none"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.003 + 0.25*0.000 + 0.20*0.000) / 0.85 = 0.002 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'no relation' (metric 0 to 0.05), same paper: holds 2769 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1202.5111-10REL1602.06271-10": {
+    "metric": -0.198,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.097 (random pair 0.031) -> 0.068; strongest shared: )[nn]\\psi, \\psi[n]\\rangle, ||n|\\psi"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.037 (random pair 0.000) -> 0.037; strongest shared: state"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.056 (random pair 0.000) -> 0.056; strongest shared: word state"
+      ],
+      "name_similarity": [
+        "'starting state' / 'final state': cosine 0.257 (random pair 0.000) -> 0.257"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "name_opposition": [
+        "opposite names: antonyms start/final, other words agree to 1.00"
+      ],
+      "relation_metric": [
+        "-(0.40*0.068 + 0.25*0.037 + 0.20*0.056 + 0.15*1.000) / 1.00 = -0.198 (order: formula, text, symbols, name)"
+      ],
+      "select_pairs": [
+        "stratum 'opposite' (metric -1 to 0), different papers: holds 1 of 431985 pairs; strongest opposite pairs taken first"
+      ]
+    }
+  },
+  "1202.5111-10REL1502.01759-20": {
+    "metric": 0.009,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.017 (random pair 0.031) -> 0.000; strongest shared: V[a]N, 2, V[n])"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.030 (random pair 0.000) -> 0.030; strongest shared: state, give"
+      ],
+      "symbol_similarity": [
+        "not used: one equation has no symbol with a meaning"
+      ],
+      "name_similarity": [
+        "'starting state' / 'connection between photocurrent statistics': cosine 0.000 (random pair 0.000) -> 0.000"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "name_opposition": [
+        "the names are not antonyms"
+      ],
+      "relation_metric": [
+        "+(0.40*0.000 + 0.25*0.030 + 0.15*0.000) / 0.80 = 0.009 (order: formula, text, name)"
+      ],
+      "select_pairs": [
+        "stratum 'no relation' (metric 0 to 0.05), different papers: holds 402897 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1202.5111-18REL1202.5111-20": {
+    "metric": 0.571,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.782 (random pair 0.031) -> 0.775; strongest shared: r, \\phi, N"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.072 (random pair 0.000) -> 0.072; strongest shared: measurement"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.787 (random pair 0.000) -> 0.787; strongest shared: symbol E in 1202.5111, symbol \\phi in 1202.5111, word separable, symbol i in 1202.5111"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.775 + 0.25*0.072 + 0.20*0.787) / 0.85 = 0.571 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'very strong' (metric 0.5 to 1), same paper: holds 636 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1205.0590-10REL1205.0590-11": {
+    "metric": 0.992,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.987 (random pair 0.031) -> 0.987; strongest shared: V[bn]N, -[nb]D, \\hat:x[b]D"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 1.000 (random pair 0.000) -> 1.000; strongest shared: side, hand, combination, variance"
+      ],
+      "symbol_similarity": [
+        "not used: one equation has no symbol with a meaning"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.987 + 0.25*1.000) / 0.65 = 0.992 (order: formula, text)"
+      ],
+      "select_pairs": [
+        "stratum 'very strong' (metric 0.5 to 1), same paper: holds 636 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1205.0590-19REL1210.7801-7": {
+    "metric": 0.156,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.042 (random pair 0.031) -> 0.011; strongest shared: V[nn](, )[nn]V, V[nn])"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.266 (random pair 0.000) -> 0.266; strongest shared: unitary, matrix, obtain"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.092 (random pair 0.000) -> 0.092; strongest shared: word matrix"
+      ],
+      "name_similarity": [
+        "'unitary matrix' / 'unitary transformation': cosine 0.447 (random pair 0.000) -> 0.447"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "name_opposition": [
+        "the names are not antonyms"
+      ],
+      "relation_metric": [
+        "+(0.40*0.011 + 0.25*0.266 + 0.20*0.092 + 0.15*0.447) / 1.00 = 0.156 (order: formula, text, symbols, name)"
+      ],
+      "select_pairs": [
+        "stratum 'moderate' (metric 0.15 to 0.3), different papers: holds 524 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1205.0590-22REL1411.7369-8": {
+    "metric": 0.3,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.562 (random pair 0.031) -> 0.548; strongest shared: N[n]N, 0[n]0, 0[nn]0"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.085 (random pair 0.000) -> 0.085; strongest shared: matrix"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.072 (random pair 0.000) -> 0.072; strongest shared: word matrix"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.548 + 0.25*0.085 + 0.20*0.072) / 0.85 = 0.3 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'strong' (metric 0.3 to 0.5), different papers: holds 24 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1205.0590-22REL1309.6507-14": {
+    "metric": 0.456,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.750 (random pair 0.031) -> 0.742; strongest shared: N[n]N, 0[n]0, 0[nn]0"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.000 (random pair 0.000) -> 0.000; strongest shared: none"
+      ],
+      "symbol_similarity": [
+        "not used: one equation has no symbol with a meaning"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.742 + 0.25*0.000) / 0.65 = 0.456 (order: formula, text)"
+      ],
+      "select_pairs": [
+        "stratum 'strong' (metric 0.3 to 0.5), different papers: holds 24 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1507.06528-2REL1507.06528-5": {
+    "metric": 0.511,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.730 (random pair 0.031) -> 0.722; strongest shared: \\mu[n]\\eta, -[n]0.5, 0.5[nn]\\eta"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.023 (random pair 0.000) -> 0.023; strongest shared: state"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 1.000 (random pair 0.000) -> 1.000; strongest shared: word photon, word signal, word probability, symbol \\eta in 1507.06528"
+      ],
+      "name_similarity": [
+        "'detection probability of faked states on Bob’s detector' / 'error rate of faked states': cosine 0.107 (random pair 0.000) -> 0.107"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "name_opposition": [
+        "the names are not antonyms"
+      ],
+      "relation_metric": [
+        "+(0.40*0.722 + 0.25*0.023 + 0.20*1.000 + 0.15*0.107) / 1.00 = 0.511 (order: formula, text, symbols, name)"
+      ],
+      "select_pairs": [
+        "stratum 'very strong' (metric 0.5 to 1), same paper: holds 636 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1507.06528-3REL1507.06528-5": {
+    "metric": 0.507,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.722 (random pair 0.031) -> 0.713; strongest shared: \\mu[n]\\eta, -[n]0.5, 0.5[nn]\\eta"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.023 (random pair 0.000) -> 0.023; strongest shared: state"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 1.000 (random pair 0.000) -> 1.000; strongest shared: word photon, word signal, word probability, symbol \\eta in 1507.06528"
+      ],
+      "name_similarity": [
+        "'detection probability of faked states on Bob’s detector' / 'error rate of faked states': cosine 0.107 (random pair 0.000) -> 0.107"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "name_opposition": [
+        "the names are not antonyms"
+      ],
+      "relation_metric": [
+        "+(0.40*0.713 + 0.25*0.023 + 0.20*1.000 + 0.15*0.107) / 1.00 = 0.507 (order: formula, text, symbols, name)"
+      ],
+      "select_pairs": [
+        "stratum 'very strong' (metric 0.5 to 1), same paper: holds 636 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1507.06528-3REL1304.6476-15": {
+    "metric": 0.07,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.099 (random pair 0.031) -> 0.070; strongest shared: e[nn]e, ([n]e, e"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.051 (random pair 0.000) -> 0.051; strongest shared: probability, state"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.023 (random pair 0.000) -> 0.023; strongest shared: word state"
+      ],
+      "name_similarity": [
+        "'detection probability of faked states on Bob’s detector' / 'acceptance probability function': cosine 0.168 (random pair 0.000) -> 0.168"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "name_opposition": [
+        "the names are not antonyms"
+      ],
+      "relation_metric": [
+        "+(0.40*0.070 + 0.25*0.051 + 0.20*0.023 + 0.15*0.168) / 1.00 = 0.07 (order: formula, text, symbols, name)"
+      ],
+      "select_pairs": [
+        "stratum 'weak' (metric 0.05 to 0.15), different papers: holds 18745 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1602.06271-15REL1602.06271-19": {
+    "metric": 0.045,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.021 (random pair 0.031) -> 0.000; strongest shared: t, V[b]V, V[nb]V"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.000 (random pair 0.000) -> 0.000; strongest shared: none"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.193 (random pair 0.000) -> 0.193; strongest shared: symbol t in 1602.06271, word short, word time"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.000 + 0.25*0.000 + 0.20*0.193) / 0.85 = 0.045 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'no relation' (metric 0 to 0.05), same paper: holds 2769 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1504.00906-16REL1504.00906-20": {
+    "metric": 0.197,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.232 (random pair 0.031) -> 0.208; strongest shared: \\hat:N, \\frac[ub]1, \\hat:N[b]1"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.000 (random pair 0.000) -> 0.000; strongest shared: none"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.421 (random pair 0.000) -> 0.421; strongest shared: symbol \\bar{x} in 1504.00906, word change"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.208 + 0.25*0.000 + 0.20*0.421) / 0.85 = 0.197 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'moderate' (metric 0.15 to 0.3), same paper: holds 2358 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1411.7369-1REL1411.7369-5": {
+    "metric": 0.265,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.156 (random pair 0.031) -> 0.129; strongest shared: p[nn]t, p[n],, \\hbar"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.253 (random pair 0.000) -> 0.253; strongest shared: wigner, representation, transform, obtain"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.553 (random pair 0.000) -> 0.553; strongest shared: word wigner, symbol W in 1411.7369, symbol p in 1411.7369, word physical"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.129 + 0.25*0.253 + 0.20*0.553) / 0.85 = 0.265 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'moderate' (metric 0.15 to 0.3), same paper: holds 2358 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1411.7369-3REL1411.7369-14": {
+    "metric": 0.059,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.073 (random pair 0.031) -> 0.043; strongest shared: \\frac[un]t, -[nu]V, -[no]V"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.132 (random pair 0.000) -> 0.132; strongest shared: motion, equation, density"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.000 (random pair 0.000) -> 0.000; strongest shared: none"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.043 + 0.25*0.132 + 0.20*0.000) / 0.85 = 0.059 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'weak' (metric 0.05 to 0.15), same paper: holds 2850 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1006.1134-2REL1006.1134-4": {
+    "metric": -0.672,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.427 (random pair 0.031) -> 0.409; strongest shared: \\mathcal:P, H[n]\\mathcal:P, \\mathcal:P[n]H"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.423 (random pair 0.000) -> 0.423; strongest shared: spoil, selfadjointness, hamiltonian"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.897 (random pair 0.000) -> 0.897; strongest shared: symbol \\mathcal{P} in 1006.1134, word involution, symbol H in 1006.1134, word symmetric"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "negated relation: '=' against '\\neq' between the same sides (agreement 0.71)"
+      ],
+      "relation_metric": [
+        "-(0.40*0.714 + 0.25*0.423 + 0.20*0.897) / 0.85 = -0.672 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'opposite' (metric -1 to 0), same paper: holds 17 of 431985 pairs; strongest opposite pairs taken first"
+      ]
+    }
+  },
+  "1006.1134-3REL1006.1134-13": {
+    "metric": 0.567,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.450 (random pair 0.031) -> 0.433; strongest shared: V[nn]x, x[n]), )[nn]A"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.602 (random pair 0.000) -> 0.602; strongest shared: gauge, scalar, hermiticity, potential"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.791 (random pair 0.000) -> 0.791; strongest shared: word symmetric, word potential, symbol V in 1006.1134, symbol A in 1006.1134"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.433 + 0.25*0.602 + 0.20*0.791) / 0.85 = 0.567 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'very strong' (metric 0.5 to 1), same paper: holds 636 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1309.6507-5REL1309.6507-14": {
+    "metric": 0.0,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.009 (random pair 0.031) -> 0.000; strongest shared: 1, (, )"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.000 (random pair 0.000) -> 0.000; strongest shared: none"
+      ],
+      "symbol_similarity": [
+        "not used: one equation has no symbol with a meaning"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.000 + 0.25*0.000) / 0.65 = 0.0 (order: formula, text)"
+      ],
+      "select_pairs": [
+        "stratum 'no relation' (metric 0 to 0.05), same paper: holds 2769 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1304.6476-13REL1304.6476-17": {
+    "metric": 0.206,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.302 (random pair 0.031) -> 0.280; strongest shared: V[an]M, V[a]\\prime, \\prime[n]M"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.191 (random pair 0.000) -> 0.191; strongest shared: residue"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.233 (random pair 0.000) -> 0.233; strongest shared: symbol M in 1304.6476, symbol V in 1304.6476, word hmm, word observation"
+      ],
+      "name_similarity": [
+        "'contribution of each such residue' / 'augmented Viterbi score of a placement': cosine 0.000 (random pair 0.000) -> 0.000"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "name_opposition": [
+        "the names are not antonyms"
+      ],
+      "relation_metric": [
+        "+(0.40*0.280 + 0.25*0.191 + 0.20*0.233 + 0.15*0.000) / 1.00 = 0.206 (order: formula, text, symbols, name)"
+      ],
+      "select_pairs": [
+        "stratum 'moderate' (metric 0.15 to 0.3), same paper: holds 2358 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1210.7801-17REL1210.7801-18": {
+    "metric": 0.797,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.621 (random pair 0.031) -> 0.609; strongest shared: \\frac[ob]n, \\frac[nn]\\psi, )[n]\\psi"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 1.000 (random pair 0.000) -> 1.000; strongest shared: robin, boundary, condition, boil"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.919 (random pair 0.000) -> 0.919; strongest shared: symbol \\psi in 1210.7801, symbol \\psi_{n} in 1210.7801, symbol M_{0} in 1210.7801, symbol n in 1210.7801"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.609 + 0.25*1.000 + 0.20*0.919) / 0.85 = 0.797 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'very strong' (metric 0.5 to 1), same paper: holds 636 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1112.4115-4REL1112.4115-6": {
+    "metric": 0.341,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.382 (random pair 0.031) -> 0.362; strongest shared: \\beta[n]P, +[nn]P, +[n]\\beta"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.000 (random pair 0.000) -> 0.000; strongest shared: none"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.724 (random pair 0.000) -> 0.724; strongest shared: word fitting, symbol \\beta_{1} in 1112.4115, symbol P in 1112.4115, word thermal"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.362 + 0.25*0.000 + 0.20*0.724) / 0.85 = 0.341 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'strong' (metric 0.3 to 0.5), same paper: holds 1164 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1407.6340-2REL1407.6340-11": {
+    "metric": 0.066,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.036 (random pair 0.031) -> 0.005; strongest shared: \\lambda, =[n]V, V[n]="
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.000 (random pair 0.000) -> 0.000; strongest shared: none"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.271 (random pair 0.000) -> 0.271; strongest shared: word transition, word rate"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.005 + 0.25*0.000 + 0.20*0.271) / 0.85 = 0.066 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'weak' (metric 0.05 to 0.15), same paper: holds 2850 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1407.6340-3REL1407.6340-5": {
+    "metric": 0.724,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.508 (random pair 0.031) -> 0.493; strongest shared: \\lambda[n]x, x[nn]1, x[n]("
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 1.000 (random pair 0.000) -> 1.000; strongest shared: site, nonlinear, parameter, initiation"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.632 (random pair 0.000) -> 0.632; strongest shared: symbol x in 1407.6340, word transition, word solution, word rate"
+      ],
+      "name_similarity": [
+        "'first-order nonlinear ordinary differential equations' / 'first-order nonlinear ordinary differential equations': cosine 1.000 (random pair 0.000) -> 1.000"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "name_opposition": [
+        "the names are not antonyms"
+      ],
+      "relation_metric": [
+        "+(0.40*0.493 + 0.25*1.000 + 0.20*0.632 + 0.15*1.000) / 1.00 = 0.724 (order: formula, text, symbols, name)"
+      ],
+      "select_pairs": [
+        "stratum 'very strong' (metric 0.5 to 1), same paper: holds 636 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1407.6340-4REL1407.6340-12": {
+    "metric": 0.346,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.404 (random pair 0.031) -> 0.385; strongest shared: n[n]-, V[bn]-, n[nn]1"
+      ],
+      "text_similarity": [
+        "not used: one equation has fewer than 3 content words of context"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.268 (random pair 0.000) -> 0.268; strongest shared: symbol n in 1407.6340, word length"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.385 + 0.20*0.268) / 0.60 = 0.346 (order: formula, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'strong' (metric 0.3 to 0.5), same paper: holds 1164 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1407.6340-9REL1407.6340-10": {
+    "metric": 0.321,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.179 (random pair 0.031) -> 0.153; strongest shared: \\lambda[n]e, =[n]\\lambda, =[nn]e"
+      ],
+      "text_similarity": [
+        "not used: one equation has fewer than 3 content words of context"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.657 (random pair 0.000) -> 0.657; strongest shared: word steady, word rate, symbol e in 1407.6340, symbol R in 1407.6340"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.153 + 0.20*0.657) / 0.60 = 0.321 (order: formula, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'strong' (metric 0.3 to 0.5), same paper: holds 1164 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1407.6340-10REL1407.6340-11": {
+    "metric": 0.269,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.102 (random pair 0.031) -> 0.074; strongest shared: R[nn]\\lambda, \\lambda, R"
+      ],
+      "text_similarity": [
+        "not used: one equation has fewer than 3 content words of context"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.657 (random pair 0.000) -> 0.657; strongest shared: word steady, word rate, symbol e in 1407.6340, symbol R in 1407.6340"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.074 + 0.20*0.657) / 0.60 = 0.269 (order: formula, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'moderate' (metric 0.15 to 0.3), same paper: holds 2358 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  },
+  "1502.01759-2REL1502.01759-6": {
+    "metric": 0.395,
+    "audit-trail": {
+      "formula_similarity": [
+        "symbol pairs of the formulas: cosine 0.306 (random pair 0.031) -> 0.284; strongest shared: \\hat:I, \\frac[nn]\\hat:I, \\hat:I[nn]\\frac"
+      ],
+      "text_similarity": [
+        "words of the info texts: cosine 0.304 (random pair 0.000) -> 0.304; strongest shared: photocurrent, component, spectral, quantum"
+      ],
+      "symbol_similarity": [
+        "symbol meanings: cosine 0.732 (random pair 0.000) -> 0.732; strongest shared: word photocurrent, word observable, symbol \\hat{I}_{\\mathrm{sin}} in 1502.01759, symbol \\hat{I}_{\\mathrm{cos}} in 1502.01759"
+      ],
+      "name_similarity": [
+        "not used: at least one equation has no name"
+      ],
+      "formula_opposition": [
+        "no negated or reversed relation, opposite sign or opposite operator"
+      ],
+      "relation_metric": [
+        "+(0.40*0.284 + 0.25*0.304 + 0.20*0.732) / 0.85 = 0.395 (order: formula, text, symbols)"
+      ],
+      "select_pairs": [
+        "stratum 'strong' (metric 0.3 to 0.5), same paper: holds 1164 of 431985 pairs; random draw with seed 180"
+      ]
+    }
+  }
+}

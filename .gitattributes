@@ -1,0 +1,6 @@
+* text=auto
+# Keep data and results byte-exact (builds are reproducible to the byte)
+output/** -text
+data/** -text
+papers.txt -text
+*.html -text

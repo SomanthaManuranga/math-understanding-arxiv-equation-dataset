@@ -1,0 +1,106 @@
+{
+  "1404.4184": {
+    "id": "1404.4184",
+    "html_url": "https://arxiv.org/html/1404.4184",
+    "html_status": 200,
+    "time_utc": "2026-12-02T20:33:52+00:00",
+    "n_display_math": 0,
+    "usable": false
+  },
+  "1603.06478": {
+    "id": "1603.06478",
+    "html_url": "https://arxiv.org/html/1603.06478",
+    "html_status": 200,
+    "time_utc": "2026-12-02T20:34:08+00:00",
+    "n_display_math": 91,
+    "usable": true,
+    "file": "1603.06478.html"
+  },
+  "1211.6907": {
+    "id": "1211.6907",
+    "html_url": "https://arxiv.org/html/1211.6907",
+    "html_status": 200,
+    "time_utc": "2026-12-02T20:34:23+00:00",
+    "n_display_math": 4,
+    "usable": true,
+    "file": "1211.6907.html"
+  },
+  "1511.01891": {
+    "id": "1511.01891",
+    "html_url": "https://arxiv.org/html/1511.01891",
+    "html_status": 200,
+    "time_utc": "2026-12-02T20:34:38+00:00",
+    "n_display_math": 0,
+    "usable": false
+  },
+  "1006.0036": {
+    "id": "1006.0036",
+    "html_url": "https://arxiv.org/html/1006.0036",
+    "html_status": 200,
+    "time_utc": "2026-12-02T20:34:54+00:00",
+    "n_display_math": 114,
+    "usable": true,
+    "file": "1006.0036.html"
+  },
+  "1605.00677": {
+    "id": "1605.00677",
+    "html_url": "https://arxiv.org/html/1605.00677",
+    "html_status": 200,
+    "time_utc": "2026-12-02T20:35:09+00:00",
+    "n_display_math": 0,
+    "usable": false
+  },
+  "1405.4495": {
+    "id": "1405.4495",
+    "html_url": "https://arxiv.org/html/1405.4495",
+    "html_status": 200,
+    "time_utc": "2026-12-02T20:35:24+00:00",
+    "n_display_math": 121,
+    "usable": true,
+    "file": "1405.4495.html"
+  },
+  "1606.00351": {
+    "id": "1606.00351",
+    "html_url": "https://arxiv.org/html/1606.00351",
+    "html_status": 200,
+    "time_utc": "2026-12-02T20:58:28+00:00",
+    "n_display_math": 5,
+    "usable": true,
+    "file": "1606.00351.html"
+  },
+  "1606.07279": {
+    "id": "1606.07279",
+    "html_url": "https://arxiv.org/html/1606.07279",
+    "html_status": 200,
+    "time_utc": "2026-12-02T20:58:44+00:00",
+    "n_display_math": 8,
+    "usable": true,
+    "file": "1606.07279.html"
+  },
+  "1408.0662": {
+    "id": "1408.0662",
+    "html_url": "https://arxiv.org/html/1408.0662",
+    "html_status": 200,
+    "time_utc": "2026-12-02T20:59:00+00:00",
+    "n_display_math": 15,
+    "usable": true,
+    "file": "1408.0662.html"
+  },
+  "1509.06809": {
+    "id": "1509.06809",
+    "html_url": "https://arxiv.org/html/1509.06809",
+    "html_status": 200,
+    "time_utc": "2026-12-02T20:59:15+00:00",
+    "n_display_math": 0,
+    "usable": false
+  },
+  "1006.1256": {
+    "id": "1006.1256",
+    "html_url": "https://arxiv.org/html/1006.1256",
+    "html_status": 200,
+    "time_utc": "2026-12-02T20:59:31+00:00",
+    "n_display_math": 112,
+    "usable": true,
+    "file": "1006.1256.html"
+  }
+}
