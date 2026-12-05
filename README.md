@@ -17,9 +17,13 @@ pipeline: structure first (LaTeXML HTML, MathML), grammar rules second (spaCy).*
 *Project Work Natural Language Processing · M.Sc. Artificial Intelligence for Industrial Applications ·
 OTH Amberg-Weiden · Winter Semester 2026/27*
 
+*Status: work in progress*
+
 </div>
 
 ---
+
+<p align="center"><img src="docs/banner.svg" width="100%" alt="Animated pipeline: arXiv HTML to equations, names, symbols, dataset, relations and RAG test"></p>
 
 ## TL;DR
 

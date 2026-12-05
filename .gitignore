@@ -25,3 +25,6 @@ report_*.blg
 .claude/
 .vscode/
 .idea/
+
+# Browser automation scratch files
+.playwright-mcp/
